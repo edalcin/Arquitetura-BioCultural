@@ -181,7 +181,6 @@ A consequência metodológica é tripla. Primeiro, **exaustividade da documenta�
 | [`c4-architecture`](https://www.skills.sh/softaworks/agent-toolkit/c4-architecture), [`design-doc-mermaid`](https://www.skills.sh/spillwavesolutions/design-doc-mermaid/design-doc-mermaid) | Diagramas C4 e Mermaid da arquitetura e das unidades |
 | [`sqlite-database-expert`](https://www.skills.sh/martinholovsky/claude-skills-generator/sqlite-database-expert) | Esquema, índices e integridade da persistência SQLite+JSON1 de cada unidade |
 | [`docx`](https://www.skills.sh/anthropics/skills/docx), [`pdf`](https://www.skills.sh/anthropics/skills/pdf), [`xlsx`](https://www.skills.sh/anthropics/skills/xlsx), [`pptx`](https://www.skills.sh/anthropics/skills/pptx) | Leitura das fontes secundárias e produção dos entregáveis documentais |
-| [`graphify`](https://www.skills.sh/graphify-labs/graphify/graphify) | Navegação e consulta da base de código e da documentação como grafo de conhecimento |
 | [`ponytail`](https://www.skills.sh/dietrichgebert/ponytail/ponytail) | Disciplina de dependência mínima e menor diff — requisito de soberania, não estilo |
 | [`mattpocock/skills`](https://www.skills.sh/mattpocock/skills) | Padrões de implementação da camada de aplicação |
 | [`caveman`](https://www.skills.sh/juliusbrussee/caveman/caveman) | Compressão da interação com o agente, para reduzir custo de operação |

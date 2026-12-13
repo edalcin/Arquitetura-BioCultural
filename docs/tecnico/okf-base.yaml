@@ -16,7 +16,6 @@ base:
         - "CLAUDE.md"
         - ".git/*"
         - ".remember/*"
-        - "graphify-out/*"
   reserved_files: # padrão da especificação; o repositório não usa nenhum dos dois
     index: "index.md"
     log: "log.md"

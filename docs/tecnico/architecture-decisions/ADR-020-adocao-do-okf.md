@@ -40,8 +40,8 @@ Restrições que a adoção respeita:
 
 - Raiz do bundle = raiz do repositório. Um link que começa com `/` funciona igual no OKF e no GitHub.
 - Entra todo `.md` versionado, inclusive `ComecePorAqui/` e os prompts de `docs/Pesquisa/IA/prompts/`.
-- Fica fora: `CLAUDE.md` (instrução para o agente, não documento da arquitetura), `.remember/**` e
-  `graphify-out/**` (existem só no computador local).
+- Fica fora: `CLAUDE.md` (instrução para o agente, não documento da arquitetura) e `.remember/**`
+  (existe só no computador local).
 - Versão da especificação: `okf_version: "0.2"`, no manifesto (O7) e nesta ADR. A especificação só
   aceita esse campo num `index.md` da raiz, que não vai existir (O2).
 
