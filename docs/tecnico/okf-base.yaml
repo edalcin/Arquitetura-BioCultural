@@ -16,6 +16,7 @@ base:
         - "CLAUDE.md"
         - ".git/*"
         - ".remember/*"
+        - ".archify/*" # diagramas e vídeos gerados pelo Archify: fontes de renderização, não documentos do bundle
   reserved_files: # padrão da especificação; o repositório não usa nenhum dos dois
     index: "index.md"
     log: "log.md"

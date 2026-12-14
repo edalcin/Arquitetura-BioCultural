@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "title": "Como reuniões e Issues movem a Arquitetura BioCultural",
+  "intro": "Três camadas de governança: dados, ferramentas e arquitetura. Hoje a camada da arquitetura funciona por reuniões e por Issues do GitHub.",
+  "outro": "A reunião decide, o Ponto-Focal valida, as Issues guardam cada pergunta e os documentos técnicos só mudam por ato próprio. A camada de cima habilita a de baixo, nunca decide por ela.",
+  "scenes": [
+    {
+      "title": "A reunião abre o ciclo",
+      "points": [
+        { "anchor": "reuniao", "title": "Reunião de governança", "text": "Enquanto o Comitê Federado não existe, a camada da arquitetura funciona por estas reuniões: Eduardo, na gestão, e Sofia Zank, Ponto-Focal do UseFlora. A conversa é transcrita, com anuência, fora do repositório.", "caption": "Tudo começa numa reunião de governança." },
+        { "anchor": "resumo", "via": "edge:10", "title": "Resumo pela IA", "text": "A IA escreve o resumo a partir da transcrição e da pauta. Eduardo confere cada decisão contra a transcrição.", "caption": "A transcrição vira um resumo, conferido por Eduardo." }
+      ]
+    },
+    {
+      "title": "Primeiro validar, depois derivar",
+      "points": [
+        { "anchor": "validar", "via": "edge:9", "title": "O portão do Ponto-Focal", "text": "A Sofia corrige o resumo por pull request ou diz que não há correção. Antes disso, nada que ela lê muda: nem as Issues, nem a pauta.", "caption": "O Ponto-Focal confere o resumo antes de qualquer mudança." },
+        { "anchor": "aplicar", "via": "edge:11", "title": "Revisão das Issues", "text": "Com o resumo validado, todas as Issues abertas e as fechadas desde a última reunião são revistas, uma a uma. Só vale como resposta o comentário de quem tem o papel que a questão pede.", "caption": "O resumo validado libera a Revisão das Issues." }
+      ]
+    },
+    {
+      "title": "As Issues guardam cada pergunta",
+      "points": [
+        { "anchor": "issues", "via": "edge:1", "title": "Uma Issue por questão", "text": "Cada pergunta que espera resposta de uma pessoa vira uma Issue com número fixo, escrita em palavras simples. A IA traduz nos dois sentidos: da fala para a linguagem técnica e de volta.", "caption": "A revisão fecha, cria e comenta Issues." },
+        { "anchor": "responde", "via": "edge:7", "title": "Resposta entre reuniões", "text": "A Sofia pode responder na própria Issue, sem esperar a reunião. A resposta vale como decisão e entra no resumo seguinte, em Decisões entre reuniões.", "caption": "Entre uma reunião e outra, o Ponto-Focal responde ali mesmo." },
+        { "anchor": "comunidades", "via": "edge:8", "title": "Camada dos dados", "text": "As comunidades decidem sobre os seus dados. Uma questão para as comunidades só fecha com a resposta delas, trazida pelo Ponto-Focal. O consentimento sobre um registro concreto nunca passa por esta governança.", "caption": "O que só as comunidades decidem segue até elas." }
+      ]
+    },
+    {
+      "title": "A arquitetura muda por ato próprio",
+      "points": [
+        { "anchor": "impactos", "via": "edge:0", "title": "Impactos da reunião", "text": "Cada decisão é confrontada com os documentos: fecha, contradiz, acrescenta, confirma ou abre algo na arquitetura.", "caption": "As decisões viram impactos sobre a arquitetura." },
+        { "anchor": "consolidado", "via": ["edge:4", "edge:5"], "action": "parallel", "title": "Estado consolidado", "text": "Cada impacto é um item I-xx. A Issue é a pergunta a uma pessoa; o item é o que muda na arquitetura. Um aponta para o outro.", "caption": "Itens de impacto e Issues ficam ligados." },
+        { "anchor": "destino", "via": "edge:2", "title": "ADRs e glossário", "text": "O item aponta; não decide. O documento de destino, como uma ADR ou o glossário, só muda por ato próprio, e até lá o texto vigente continua valendo.", "caption": "Uma emenda leva o item ao documento de destino." },
+        { "anchor": "ferramentas", "via": "edge:3", "title": "Camada das ferramentas", "text": "Quem mantém cada unidade decide deploy, versão e segurança. Hoje o caso implementado é o BioCultDB integrado ao BioCultTermos, que segue as regras fixadas pela arquitetura.", "caption": "As ferramentas implementam a regra." }
+      ]
+    },
+    {
+      "title": "O ciclo recomeça",
+      "points": [
+        { "anchor": "pauta", "via": "edge:6", "title": "Pauta da próxima reunião", "text": "Das Issues abertas, Eduardo escolhe até três decisões, mais as rápidas da abertura e os informes. A pauta congela no dia da reunião, e o ciclo começa de novo.", "caption": "As Issues abertas formam a próxima pauta." }
+      ]
+    }
+  ]
+}
