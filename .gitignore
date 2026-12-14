@@ -12,3 +12,6 @@ docs/Governanca/Arquitetura/Reunioes/*.txt
 
 # Planilha movida para o repositório projeto-gef-mcti-entre-ciencias (2026-10-03)
 docs/SiBBr_SISGEN_CTA_Todas_fontes.xlsx
+
+# Páginas geradas pelo Archify (locais)
+.archify/
