@@ -49,7 +49,8 @@ Documentos de impactos por reunião:
 
 ## 1. Estado consolidado
 
-Situação em 2026-10-03, depois de três reuniões com o Ponto-Focal. Nenhum documento de arquitetura
+Situação em 2026-12-14, depois de três reuniões com o Ponto-Focal e da resposta dela na Issue
+[#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) (01/12, item I-20). Nenhum documento de arquitetura
 foi alterado por efeito delas até aqui. *Origem* é a reunião que criou o item; o documento de
 impactos daquela reunião tem a análise. Referências ao destino são por seção ou ponto; o número de
 linha, quando aparece, é só dica.
@@ -75,6 +76,7 @@ linha, quando aparece, é só dica.
 | I-17 | Conflito entre coletivos | confirmado (parte aberta) | emenda ao ADR-015 (K3); requisito de relatórios de pendência | [#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27) |
 | I-18 | Incerteza declarada | confirmado (parte aberta) | emenda ao ADR-015 (K7); requisito de relatórios de pendência | [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) |
 | I-19 | Domesticação e manejo | aberto | — | [#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) |
+| I-20 | Princípios da 3ª oficina do UseFlora | aberto | — | [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) |
 
 ```mermaid
 flowchart LR
@@ -257,7 +259,7 @@ flowchart LR
 - **Origem:** decisão 9 de 16/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-16-reuniao-sofia.md)); reafirmado em 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 16/09](../Governanca/Arquitetura/Reunioes/2026-09-16-impactos-reuniao-sofia.md) e [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
 - **Questão aberta:** [#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)
 - **Alimenta:** —
-- **Histórico:** 16/09 criado · 29/09 reafirmado · 03/10 questão aberta #18
+- **Histórico:** 16/09 criado · 29/09 reafirmado · 03/10 questão aberta #18 · 01/12 reforçado pelo princípio 5 da oficina de 16/11 (I-20)
 - **Leitura:** Se a comunidade corrige, contesta ou acrescenta sobre uma Evidência, o que produz é Relato. Não há onde ele nascer: a comunidade quase nunca tem Unidade Federada. É também o caminho pelo qual o BioCultDB toca dado primário. Ver §2.
 
 ### I-15 — Composição e mandato das camadas de governança
@@ -268,7 +270,7 @@ flowchart LR
 - **Origem:** decisão de 16/09 sobre camadas de governança ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-16-reuniao-sofia.md)); revista em 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 16/09](../Governanca/Arquitetura/Reunioes/2026-09-16-impactos-reuniao-sofia.md) e [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
 - **Questão aberta:** [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29)
 - **Alimenta:** —
-- **Histórico:** 16/09 criado · 29/09 convite a Viviane Kruel · 03/10 questões abertas #11, #12 e #29
+- **Histórico:** 16/09 criado · 29/09 convite a Viviane Kruel · 03/10 questões abertas #11, #12 e #29 · 01/12 reforçado pelos princípios 2 e 4 da oficina de 16/11 (I-20)
 - **Leitura:** A camada dos dados é das comunidades e está definida; as camadas da arquitetura e das ferramentas seguem sem composição, sem mandato e sem regra de formação. Hoje a camada de arquitetura é, de fato, uma reunião de duas pessoas. Em 29/09 Eduardo convidou Viviane Kruel como interlocutora de fontes primárias (BioCultRelatos).
 
 ### I-16 — Raiz legal com três grupos; listas não exaustivas
@@ -314,6 +316,24 @@ flowchart LR
 - **Alimenta:** —
 - **Histórico:** 29/09 criado · 03/10 questão aberta #13
 - **Leitura:** Evidência da relação entre grupos e plantas numa escala de tempo longa, diferente da evidência de uso. Nenhum documento de arquitetura a modela. Insumo conhecido: o UseFlora troca indicadores por categorias. Espera a reunião com Nivaldo e Carol.
+
+### I-20 — Princípios da 3ª oficina participativa do UseFlora
+
+- **Situação:** aberto
+- **Tipo:** acrescenta; abre — princípios, ainda não as regras mínimas de adesão
+- **Destino:** ADR-004 (D3, regras de adesão); ADR-006 (protocolo de adesão à federação); ADR-015 (consentimento); `propostaGovernanca.md` §5.11 e §8.1, item 13; `proximosPassos.md` ⑭
+- **Origem:** oficina de 16/11 no Congresso Brasileiro de Etnobiologia, com o Comitê Gestor do UseFlora e lideranças e pesquisadores das ciências ancestrais; trazida por Sofia (Ponto-Focal) na [Issue #14, comentário de 01/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7308364085). Resposta entre reuniões: entra em "Decisões entre reuniões" do próximo resumo.
+- **Questão aberta:** [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) — se os princípios já valem como as regras mínimas ou se o Comitê Gestor ainda vai detalhá-las
+- **Alimenta:** —
+- **Histórico:** 01/12 criado a partir da resposta na #14 · 14/12 registrado; pergunta de volta em rascunho
+- **Leitura:** Cinco princípios, na ordem da [sistematização](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7308364085):
+  1. **Territórios e maretórios no centro** — salvaguardas locais, "incluindo protocolos bioculturais"; formação de base nas comunidades; vínculo com a Plataforma de Territórios Tradicionais. Novo para a arquitetura: nenhum documento modela protocolo biocultural nem esse vínculo.
+  2. **Governança participativa** "com poder de tomada de decisão, não apenas consultiva" — Comitê Gestor, conselho consultivo e outras instâncias. Reforça I-15: as camadas seguem sem mandato.
+  3. **Consentimento livre, prévio e informado** "tanto para o acesso quanto para a entrada de dados". Hoje o CLPI aparece como condição de publicação (ADR-004, BioCultRelatos antes de `visibility: public`); a oficina o põe também **na entrada**, antes de o registro existir.
+  4. **Reconhecimento das ciências ancestrais** — identificar guardiões e guardiãs, garantir sua participação na governança e a soberania sobre os dados. Liga-se a I-15 e à Câmara Setorial dos Guardiões citada em I-18.
+  5. **Soberania sobre os dados, primários ou secundários** — "contestar, validar e complementar as informações (e também corrigir ou retirar)"; soberania sobre os nomes de cada lugar. Contestar e complementar dado secundário é o caso de I-14 (Relato sobre Evidência, §2); retirar liga-se a I-05; os nomes locais tocam os rótulos do BioCultTermos (SKOS-XL).
+
+  São diretrizes. A Issue #14 pede regras que cada instalação aceita para entrar (registrar acesso, respeitar marcas de sensibilidade, consentimento revogável); os princípios 3 e 5 cobrem parte disso, mas não dizem como verificar a adesão.
 
 ---
 

@@ -11,6 +11,21 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.
 
 ---
 
+## [4.3.1] - 2026-12-14
+
+**Respostas do Ponto-Focal nas *Issues*.** Prompts P-0038 e P-0039.
+
+### Adicionado
+
+- Item de impacto [I-20](impactos-na-arquitetura.md#i-20--princípios-da-3ª-oficina-participativa-do-useflora): os cinco princípios da 3ª oficina participativa do UseFlora (16/11), trazidos por Sofia Zank na *Issue* #14 em 01/12. Pergunta de volta na #14: os princípios já são as regras mínimas de entrada?
+
+### Alterado
+
+- Licença: concordância de Sofia Zank com a CC BY 4.0 (06/11, *Issue* #35) registrada no `README.md`, em `proximosPassos.md` (não bloqueia mais o release) e em `propostaGovernanca.md` (§1, §6.4 e lacuna 4 de §8.1, agora resolvida neste repositório).
+- `proximosPassos.md` ⑭ e pauta da próxima reunião: estado da #14.
+
+---
+
 ## [4.3.0] - 2026-11-01
 
 **Escopo de implementação (Aceito).** Nova [ADR-021](architecture-decisions/ADR-021-escopo-de-implementacao.md): BioCultDB integrado ao BioCultTermos é o único caso implementado; BioCultRelatos, BioCultAcervos, BioCultNaturalistas e Pluriverso são propostas, sem implementação e sem stack.

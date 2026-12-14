@@ -35,7 +35,7 @@ Essas decisões resolvem a camada técnica. Mas arquitetura não é governança:
 
 - O modelo de dados que estrutura consentimento e visibilidade (ADR-003) está formalmente em status **"Proposto — aguardando validação com comunidades e pesquisadores"** — o campo que mais depende de legitimidade comunitária ainda não foi validado por nenhuma comunidade.
 - O protocolo de admissão de novos membros da federação (ADR-006) tem um bloqueador não resolvido: a **autenticação da decisão do Comitê Federado (E4)** — hoje não há mecanismo técnico que garanta que uma decisão de admissão ou remoção reflete a deliberação do comitê, e não a ação isolada de quem tem acesso ao sistema.
-- A licença do próprio projeto está, no README, declarada como **"A definir — considerando licenças que respeitem os princípios C.A.R.E."** — uma arquitetura que promete soberania de dados sem uma licença definida deixa em aberto a primeira pergunta que uma comunidade tradicional faria: sob quais termos meu conhecimento pode circular?
+- A licença do próprio projeto está, no README, declarada como **"A definir — considerando licenças que respeitem os princípios C.A.R.E."** — uma arquitetura que promete soberania de dados sem uma licença definida deixa em aberto a primeira pergunta que uma comunidade tradicional faria: sob quais termos meu conhecimento pode circular? *(Resolvida em 03/10/2026: ver §6.4 e lacuna 4 de §8.1.)*
 
 Esta proposta não substitui nenhuma decisão arquitetural existente — ela nomeia, para cada uma dessas lacunas e para o restante do sistema, **quem decide, com que processo, e o que acontece quando a decisão muda**. Apoia-se em três corpos de referência: os princípios CARE e o padrão **OCAP®** (*Ownership, Control, Access, Possession* — FIRST NATIONS INFORMATION GOVERNANCE CENTRE, s.d.) como fundamento ético; o marco legal brasileiro e internacional (Lei 13.123/2015, LGPD, Protocolo de Nagoya, Convenção nº 169 da OIT) como fundamento normativo; e o precedente institucional mais próximo do domínio desta arquitetura — o *Indigenous Data Governance Task Group* do GBIF, criado em 28 de julho de 2025 sob liderança de Lydia J. Jennings, com o objetivo declarado de tornar o Darwin Core compatível com CARE (GLOBAL BIODIVERSITY INFORMATION FACILITY, 2025) — como evidência de que essas exigências não são exclusividade desta proposta, mas uma tendência já em curso na infraestrutura internacional de dados de biodiversidade.
 
@@ -568,7 +568,7 @@ Requisitos mínimos, por unidade:
 
 ### 6.4 Licenciamento de código, dados e conteúdo
 
-O README declara a licença do projeto como "a definir". A proposta é resolver a lacuna com **três regimes distintos**, porque tratar código, documentação e conhecimento tradicional sob a mesma licença é o erro que produz tanto exposição quanto imobilismo:
+Até 03/10/2026 o README declarava a licença do projeto como "a definir". A proposta resolve a lacuna com **três regimes distintos**, porque tratar código, documentação e conhecimento tradicional sob a mesma licença é o erro que produz tanto exposição quanto imobilismo:
 
 | Camada | Licença proposta | Razão |
 |---|---|---|
@@ -641,7 +641,7 @@ Nomeadas, com responsável e o que falta. Nenhuma delas é hipotética: todas fo
 | 1 | **Autenticação da decisão do Comitê Federado** (ADR-006, E4) | Comitê + mantenedor do Pluriverso | Mecanismo definido e implementado. **Bloqueia** o deploy em produção da fila de inscrição |
 | 2 | **ADR-003 ainda "Proposto"**, sem validação comunitária | Comitê + comunidades piloto | Piloto com três comunidades e passagem do ADR a "Aceito" |
 | 3 | **Protocolo escrito do Comitê Federado** | Comitê | Quórum, convocação, o que exige consenso, prazos, publicação das decisões |
-| 4 | **Licença do projeto indefinida** | Autor + Comitê | Adotar os três regimes de §6.4 e refletir no README e nos repositórios |
+| 4 | **Licença do projeto** — resolvida neste repositório | Autor + Comitê | Feito em 03/10/2026: documentação sob CC BY 4.0, script sob MIT, dados de CTA fora de licença aberta; concordância de quem já tinha contribuído em 06/11/2026 ([#35](https://github.com/edalcin/Arquitetura-BioCultural/issues/35)). Falta conferir os repositórios das ferramentas |
 | 5 | **Log de uso e evidência para repartição** | Pluriverso | Log de consulta/download, finalidade declarada, DOI de conjunto, relatório anual por membro |
 | 6 | **Extensões de consentimento** (`scope`, `purpose`, `permittedUses[]`, `expiresAt`, `protocolReference`, `language`, `revokedAt`) | BioCultRelatos + ADR-003 | Campos no modelo e no fluxo de CLPI |
 | 7 | **Rótulos culturais TK/BC** | BioCultRelatos, BioCultAcervos, BioCultTermos + ADR-003 | Campo próprio, distinto de `permissions.license`, e interface de aplicação pela comunidade |

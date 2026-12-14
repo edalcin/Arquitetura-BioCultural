@@ -127,8 +127,8 @@ traduzir e adaptar, desde que cite a fonte. Exceções:
 - **Código:** o script `docs/tecnico/bin/termos-status.ps1` está sob MIT. As ferramentas da federação têm,
   cada uma, a licença do próprio repositório.
 
-Até 03/10/2026 o arquivo de licença era a GPL-3.0. A concordância dos colaboradores com a mudança é
-registrada na [questão #35](https://github.com/edalcin/Arquitetura-BioCultural/issues/35).
+Até 03/10/2026 o arquivo de licença era a GPL-3.0. Sofia Zank, que contribuiu com correções enquanto
+valia a GPL, concordou com a mudança em 06/11/2026, na [questão #35](https://github.com/edalcin/Arquitetura-BioCultural/issues/35).
 
 ## Agradecimentos
 

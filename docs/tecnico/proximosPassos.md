@@ -31,8 +31,8 @@ Custódia Local e Envio ao pluriverso, parada após a pesquisa — retomar pelo 
 
 ### 1.1 Publicar a versão 4.0.0
 
-1. **Concordância de Sofia com a licença CC BY 4.0** — questão
-   [#35](https://github.com/edalcin/Arquitetura-BioCultural/issues/35). Bloqueia o release.
+1. ~~**Concordância de Sofia com a licença CC BY 4.0**~~ — **feita** em 06/11/2026, na questão
+   [#35](https://github.com/edalcin/Arquitetura-BioCultural/issues/35). Não bloqueia mais o release.
 2. **Leitura humana dos textos novos** — `ComecePorAqui/` (resumo executivo, glossário, guias),
    `docs/Governanca/README.md` e READMEs das camadas, `docs/Pesquisa/README.md`. Foram escritos por
    subagentes e ninguém da governança os revisou.
@@ -149,7 +149,7 @@ fecha sai desta tabela.
 | ⑩ | Onde mora o vídeo original | [#25](https://github.com/edalcin/Arquitetura-BioCultural/issues/25) | Mídia no BioCultRelatos (K8.4) |
 | ⑪ | `und` como estado transitório | Decisão técnica (§1.4) | Curadoria |
 | ⑫ | ADR-016 → *Aceito* | ④ e o Comitê | Endpoint de harvest |
-| ⑭ | Princípios mínimos que toda instância aceita | [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14); conteúdo já tem casa em ADR-004 D3 e `propostaGovernanca.md` §5.11 | Admissão de membros |
+| ⑭ | Princípios mínimos que toda instância aceita | [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14); cinco princípios da oficina de 16/11 chegaram em 01/12 ([I-20](impactos-na-arquitetura.md#i-20--princípios-da-3ª-oficina-participativa-do-useflora)); falta saber se já são as regras de entrada (pergunta de volta em 14/12); conteúdo já tem casa em ADR-004 D3 e `propostaGovernanca.md` §5.11 | Admissão de membros |
 | ⑮ | Composição da governança da arquitetura | [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11); convites em [#33](https://github.com/edalcin/Arquitetura-BioCultural/issues/33) | Entrada de novos participantes |
 | ⑯ | Sincronização assíncrona para baixa conectividade | Respondida pela visão Custódia Local e Envio (§1.5): sai daqui quando a ADR central for escrita | Uso em campo |
 | ⑰ | Auditoria dos prompts do BioCultDB contra envio de dado sensível a provedor externo de IA | Política escrita (`propostaGovernanca.md` §5.12, item 9); auditoria pendente no BioCultDB | Conformidade da extração por IA |
@@ -163,7 +163,7 @@ fecha sai desta tabela.
 
 ```mermaid
 flowchart TD
-    S35["#35 licença"] --> R["Release v4.0.0"]
+    S35["#35 licença<br/>feita 06/11"] -.-> R["Release v4.0.0"]
     I9["#9 conteúdo sagrado<br/>de artigo"] --> A19["ADR-019"]
     I10["#10 sagrado e sigilo"] --> A19
     I10 --> A16["ADR-016 → Aceito"]
@@ -202,7 +202,6 @@ Só o BioCultDB (com o BioCultTermos) está implementado. Das demais ferramentas
 - **Verificações do documento de impactos** — [`impactos-na-arquitetura.md`](impactos-na-arquitetura.md) §4 (antes da ADR-018).
 - **Diagramas C4** (`docs/tecnico/c4-model/`) — falam em coleta de registros `visibility: public`; desatualizados na letra desde a ADR-016.
 - **`propostaGovernanca.md` §5.5** — descreve Label/Notice sem citar o regime enunciativo, que decide qual dos dois se aplica.
-- **`propostaGovernanca.md` §6.4 e lacuna 4** — ainda dizem que a licença está "a definir"; a CC BY 4.0 foi adotada.
 - **Descrição técnica** (`docs/tecnico/README.md`, "Quatro Fontes") — ainda usa "evidências" como termo guarda-chuva em vários pontos.
 - **Slide "Cinco perguntas que só vocês podem responder"** (`docs/Pesquisa/apresentacoes/`) — conferir se segue coerente com as pautas e as *Issues* atuais.
 - **BioCultPapers** — repositório arquivado; 1 link no `README.md` e 1 no `CLAUDE.md` apontam para caminhos antigos. Só corrige se for desarquivado.

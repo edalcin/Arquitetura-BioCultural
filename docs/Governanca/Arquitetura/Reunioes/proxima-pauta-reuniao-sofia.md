@@ -94,6 +94,8 @@ completa, sem data.
 - [#12][i12] Viviane aceita participar da governança pelas fontes primárias?
 - [#13][i13] Nivaldo e Carol já conversaram sobre domesticação e manejo? Eduardo pode ouvir?
 - [#14][i14] O Comitê Gestor do UseFlora respondeu sobre as regras mínimas para entrar na federação?
+  Chegaram em 01/12 os cinco princípios da oficina de 16/11; falta saber se já são as regras ou se
+  o Comitê vai detalhá-las (pergunta de 14/12, na própria questão).
 - [#15][i15] A lista de povos indígenas da FUNAI já chegou?
 
 ## Para levar às comunidades
