@@ -11,13 +11,34 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.
 
 ---
 
+## [4.4.0] - 2026-12-22
+
+**Compromissos de adesão à federação.** Respostas dadas nas *Issues* #13, #14 e #15 levadas aos documentos. Prompts P-0042 e P-0043.
+
+### Adicionado
+
+- `propostaGovernanca.md` §7.4: os onze compromissos propostos por Sofia Zank em 22/12 ([#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7962198265)), com o que a arquitetura já prevê e o que falta em cada um; lacuna 15 em §8.1 (ratificação e verificação).
+- Verbete **Compromissos de Adesão** no `CONTEXT.md` e no glossário de `ComecePorAqui/`; parágrafo no guia de comunidades e dados.
+
+### Alterado
+
+- Notas datadas na ADR-004 (D3) e na ADR-006 (E1): a declaração de quem pede entrada tem os compromissos como referência. As decisões não mudam.
+- `impactos-na-arquitetura.md`: I-20 confirmado, com parte aberta; I-14 e I-15 reforçados; I-16 (lista da FUNAI recebida, de 1998) e I-19 (reunião com Nivaldo e Carol) atualizados.
+- `proximosPassos.md` e informes da próxima pauta: estado das três questões.
+
+### Pendente
+
+- Alcance do consentimento de entrada quando a fonte é um artigo publicado (compromisso 6): duas leituras, pergunta ao Ponto-Focal na *Issue* [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57).
+
+---
+
 ## [4.3.1] - 2026-12-14
 
 **Respostas do Ponto-Focal nas *Issues*.** Prompts P-0038 e P-0039.
 
 ### Adicionado
 
-- Item de impacto [I-20](impactos-na-arquitetura.md#i-20--princípios-da-3ª-oficina-participativa-do-useflora): os cinco princípios da 3ª oficina participativa do UseFlora (16/11), trazidos por Sofia Zank na *Issue* #14 em 01/12. Pergunta de volta na #14: os princípios já são as regras mínimas de entrada?
+- Item de impacto [I-20](impactos-na-arquitetura.md#i-20--compromissos-de-adesão-à-federação-3ª-oficina-do-useflora): os cinco princípios da 3ª oficina participativa do UseFlora (16/11), trazidos por Sofia Zank na *Issue* #14 em 01/12. Pergunta de volta na #14: os princípios já são as regras mínimas de entrada?
 
 ### Alterado
 

@@ -8,7 +8,7 @@ description: "Pauta curta e proposta para a próxima reunião de governança da 
 - **Participantes:** Sofia Zank (UseFlora, Ponto-Focal), Eduardo Dalcin (gestão da arquitetura); Viviane Kruel, se aceitar o convite ([#12][i12])
 - **Duração:** 60 min · **Data:** Sofia agenda (pelo menos 15 dias depois de 29/09)
 - **Questões desta reunião:** [milestone "Próxima reunião"][ms] · **Painel de todas as questões:** [#6][i6]
-- **Situação:** proposta, gerada em 03/10/2026 a partir das questões da milestone; resumo das mudanças de método acrescentado em 04/10. Congela no dia da reunião, com a data no nome do arquivo.
+- **Situação:** proposta, gerada em 03/10/2026 a partir das questões da milestone; resumo das mudanças de método acrescentado em 04/10; informes atualizados em 22/12. Congela no dia da reunião, com a data no nome do arquivo.
 
 > **Como usar.** Cada item leva à sua questão, uma *Issue* com número fixo. Dúvida, opinião ou
 > correção: comente na própria questão. Se algo mudar, a pauta é gerada de novo. Nenhum item pede
@@ -92,11 +92,13 @@ completa, sem data.
 ## Informes (5 min)
 
 - [#12][i12] Viviane aceita participar da governança pelas fontes primárias?
-- [#13][i13] Nivaldo e Carol já conversaram sobre domesticação e manejo? Eduardo pode ouvir?
-- [#14][i14] O Comitê Gestor do UseFlora respondeu sobre as regras mínimas para entrar na federação?
-  Chegaram em 01/12 os cinco princípios da oficina de 16/11; falta saber se já são as regras ou se
-  o Comitê vai detalhá-las (pergunta de 14/12, na própria questão).
-- [#15][i15] A lista de povos indígenas da FUNAI já chegou?
+
+Já respondidas nas próprias questões, só para conhecimento:
+
+- [#13][i13] Domesticação e manejo: Eduardo se reuniu com Nivaldo e Carol.
+- [#14][i14] Regras para entrar na federação: a sua proposta de 22/12, com onze compromissos, entrou
+  na [proposta de governança](../../Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação).
+- [#15][i15] Lista de povos indígenas da FUNAI: recebida.
 
 ## Para levar às comunidades
 
@@ -115,7 +117,8 @@ Abertas, com número, esperando vez — nenhuma se perde:
 - **Para decidir numa próxima reunião:** conflito entre coletivos em unidades diferentes
   ([#16][i16]); "não tenho certeza" e o sagrado ([#17][i17]); correção de artigo pela comunidade
   ([#18][i18]); rótulos — levantamento, tipos de restrição e quem muda ([#19][i19], [#20][i20],
-  [#21][i21]); contato para mudar de ideia ([#22][i22]); retirada do banco a pedido ([#23][i23]).
+  [#21][i21]); contato para mudar de ideia ([#22][i22]); retirada do banco a pedido ([#23][i23]);
+  consentimento para informação de artigo já publicado ([#57][i57]).
 - **Esperam quem responda pelas fontes primárias:** edição e guarda de vídeo ([#24][i24],
   [#25][i25]).
 - **Atos de gestão de Eduardo:** [lista][gestao].
@@ -151,3 +154,4 @@ ficou como [retrato](2026-10-03-retrato-pauta-formato-antigo.md).
 [i27]: https://github.com/edalcin/Arquitetura-BioCultural/issues/27
 [i28]: https://github.com/edalcin/Arquitetura-BioCultural/issues/28
 [i29]: https://github.com/edalcin/Arquitetura-BioCultural/issues/29
+[i57]: https://github.com/edalcin/Arquitetura-BioCultural/issues/57

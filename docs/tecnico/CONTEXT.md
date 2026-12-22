@@ -50,6 +50,14 @@ _Avoid_: Sincronizar (promete duas vias), Upload, Push, Publicação
 O corpo que decide admissão de membros, mapeamentos entre vocabulários e vocabulário de
 arquitetura. Nenhuma unidade decide por outra.
 
+**Compromissos de Adesão**:
+As regras que toda instância aceita ao pedir entrada na federação: onze, em cinco grupos
+(territórios e maretórios; governança participativa; consentimento; ciências ancestrais; soberania
+sobre os dados). São declaração de quem adere, avaliada por pessoas, nunca teste automático. Texto
+de referência em `docs/Governanca/Proposta/propostaGovernanca.md` §7.4, a ratificar pelo Comitê
+Federado.
+_Avoid_: Carta de adesão, Princípios mínimos, Termo de uso
+
 **Ponto-Focal**:
 A pessoa que uma iniciativa parceira designa para a interlocução com a arquitetura: recebe as
 pendências que dependem de consideração humana, sistematiza demandas e encaminha ao corpo que

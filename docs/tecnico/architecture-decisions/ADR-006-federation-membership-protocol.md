@@ -30,6 +30,8 @@ A mesma interface pública usada para consultas federadas ganha um formulário d
 - **Contato responsável** (e-mail)
 - **Declaração de conformidade C.A.R.E.**
 
+> **Nota 2026-12-22:** a declaração passa a ter como conteúdo de referência os onze [compromissos de adesão](../../Governanca/Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação) ([questão #14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7962198265)), a ratificar pelo Comitê Federado. O campo `care_declaration` não muda. São matéria da avaliação humana (E2), nunca do probe (E3). Como o texto pode receber complementações, quem implementar deve guardar também a versão aceita pelo solicitante.
+
 **Alternativas descartadas:**
 - *Inscrição só por Git (PR ao registry)*: exige literacia em Git de todo candidato a membro — barreira alta para comunidades tradicionais e acervos museológicos, público-alvo primário da v3.2.
 - *Admissão só por convite pessoal do mantenedor*: não escala e recria um ponto único de decisão, na prática, mesmo com Comitê nominal.

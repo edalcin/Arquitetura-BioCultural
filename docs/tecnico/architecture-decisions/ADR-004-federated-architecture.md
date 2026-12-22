@@ -52,6 +52,8 @@ O Pluriverso é governado por um **comitê composto por representantes de cada m
 
 **Consequência:** A federação é mais lenta para decidir, mas suas decisões têm legitimidade junto às comunidades. O protocolo de governança (quórum, mandatos, processo de votação) deve ser documentado separadamente.
 
+> **Nota 2026-12-22:** as regras mínimas que toda instância aceita ao aderir têm texto de referência: os onze compromissos propostos pelo Ponto-Focal do UseFlora ([questão #14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7962198265)), em [`propostaGovernanca.md` §7.4](../../Governanca/Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação). A ratificação cabe ao Comitê Federado, quando constituído. A decisão D3 não muda.
+
 ### D4 — Política de Saída de Membro: Remoção Imediata e Completa
 
 Quando um membro decide sair da federação, **todos os seus dados são removidos imediatamente do índice central do Pluriverso**, incluindo os mapeamentos SKOS que envolvem seus conceitos. O processo é auditável.

@@ -20,6 +20,8 @@ Algumas escolhas só a comunidade faz, e nenhuma reunião faz por ela:
 - quando um registro deixa de ser restrito;
 - quais saberes não devem ser digitados.
 
+**O que quem entra na federação promete às comunidades.** Há uma proposta de onze [compromissos de adesão](../docs/Governanca/Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação), nascida da oficina do UseFlora de 16/11/2026. Entre eles: obter o consentimento para a entrada e para o acesso aos dados, e garantir o direito de contestar, corrigir ou retirar informações. O texto ainda pode mudar com a conversa com as comunidades.
+
 **O que a comunidade não precisa decidir:** detalhes técnicos (nomes de campos, formatos). Isso é o desenho da arquitetura. Se quiser opinar sobre o desenho, pode, mas não é obrigação.
 
 Um Ponto-Focal fala pela iniciativa que o indicou. Ele **não** dá o consentimento da comunidade sobre um registro. Esse consentimento é coletivo e dado registro a registro.

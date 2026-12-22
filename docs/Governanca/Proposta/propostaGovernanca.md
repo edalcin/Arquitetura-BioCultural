@@ -505,7 +505,7 @@ A LGPD incide sobre esta plataforma de forma mais intensa do que sobre a maior p
 | Transferência internacional (arts. 33–36) | Instância hospedada fora do Brasil ou acesso por instituição estrangeira exige base legal explícita do art. 33 — em regra, o consentimento específico e destacado do inciso VIII, informando o caráter internacional | §6.1, §7.2 |
 | Ação coletiva (art. 42, §3º) | Reconhecida como via disponível à comunidade; não substitui titularidade coletiva (§3.4) | — |
 
-Um esclarecimento de papéis, porque ele determina responsabilidade jurídica: **cada membro da federação é controlador dos dados que registra**; o Pluriverso é controlador do índice derivado que mantém, e não do dado de origem. Essa separação é consequência direta do desenho federado e precisa estar declarada no contrato de adesão à federação — sem ela, um incidente em uma unidade contamina juridicamente todas as demais.
+Um esclarecimento de papéis, porque ele determina responsabilidade jurídica: **cada membro da federação é controlador dos dados que registra**; o Pluriverso é controlador do índice derivado que mantém, e não do dado de origem. Essa separação é consequência direta do desenho federado e precisa estar declarada no contrato de adesão à federação, ao lado dos compromissos de §7.4 — sem ela, um incidente em uma unidade contamina juridicamente todas as demais.
 
 ### 5.12 O que a plataforma nunca fará
 
@@ -536,7 +536,7 @@ Compromissos negativos são mais verificáveis que promessas. Esta lista é curt
 
 O critério de admissão de uma comunidade como membro é a **autoidentificação**, nos termos do Decreto nº 6.040/2007, art. 3º, I — não uma lista fechada de segmentos nem validação por terceiros. As 29 classificações do Decreto nº 8.750/2016, já usadas no BioCultDB, servem para caracterizar, não para autorizar.
 
-O protocolo de inscrição já está definido (ADR-006): todo pedido nasce em `pending` e só o Comitê o move para `active` ou `rejected`, com motivo obrigatório em caso de recusa (E2); a `care_declaration` é campo obrigatório do pedido; o probe técnico automático é **sinal para o Comitê, nunca gate automático** (E3); e o `member_id` nunca é reciclado (E5).
+O protocolo de inscrição já está definido (ADR-006): todo pedido nasce em `pending` e só o Comitê o move para `active` ou `rejected`, com motivo obrigatório em caso de recusa (E2); a `care_declaration` é campo obrigatório do pedido, e o seu conteúdo de referência são os compromissos de adesão (§7.4); o probe técnico automático é **sinal para o Comitê, nunca gate automático** (E3); e o `member_id` nunca é reciclado (E5).
 
 **O bloqueador aberto.** A autenticação da decisão do Comitê — item **E4** do ADR-006 — está explicitamente fora do escopo daquele ADR e **não resolvida**. Hoje, nada garante tecnicamente que um `PATCH` que ativa ou recusa um pedido reflita deliberação do Comitê, e não a ação isolada de quem tem acesso ao sistema. É o bloqueador mais sério desta camada de governança: sem ele, o Comitê Federado é uma figura documental. O próprio ADR-006 registra que isso **bloqueia deploy em produção da fila de inscrição**. Retomado em §8.1.
 
@@ -630,6 +630,41 @@ A Arquitetura BioCultural não pretende substituir as iniciativas nacionais em c
 
 O enquadramento internacional dessa discussão já está posto: uma infraestrutura global de dados de uso da biodiversidade que reconheça conhecimento indígena e local exige, antes de padrões técnicos, arranjos de governança que reconheçam autoridade (PANKARARU et al., 2026). E o precedente institucional imediato continua sendo o piloto de TK/BC Labels do GBIF (GLOBAL BIODIVERSITY INFORMATION FACILITY, 2025), cujo resultado deve orientar a implementação de §5.5 em vez de ser antecipado por ela.
 
+### 7.4 Compromissos de adesão à federação
+
+Quem adere à arquitetura assume onze compromissos. O texto é a **proposta de Sofia Zank, Ponto-Focal do UseFlora**, de 22/12/2026 ([questão #14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7962198265)), que transforma em regras os cinco princípios da 3ª oficina participativa do UseFlora (16/11/2026), com o Comitê Gestor do projeto e lideranças e pesquisadores das ciências ancestrais.
+
+**O que este texto é, e o que não é.** A questão foi encerrada "por ora": segundo a autora, o amadurecimento da política de dados do UseFlora com povos indígenas, povos e comunidades tradicionais e agricultores familiares "poderá resultar em futuras complementações". Vale como texto de referência da adesão. A ratificação cabe ao Comitê Federado, ainda não constituído (§2), e qualquer mudança que afete as comunidades passa pela consulta de §7.1.
+
+A coluna "Compromisso" é literal. As outras duas são leitura técnica da arquitetura, não da autora. A numeração é corrida: o original pula o 4 e repete o 6.
+
+| # | Compromisso — "Quem adere à arquitetura compromete-se a:" | O que a arquitetura já prevê | O que falta |
+|---|---|---|---|
+| | **A) Territórios e maretórios** | | |
+| 1 | Tratar os territórios e maretórios como centrais na gestão de conhecimentos tradicionais | `location`, com precisão escolhida pela comunidade (§5.2) | Território e maretório como referência própria, distinta da coordenada de coleta |
+| 2 | Buscar estabelecer a interoperabilidade com a Plataforma de Territórios Tradicionais. | Integração desenhada no [C4, nível 1](../../tecnico/c4-model/01-context-diagram.md) | Nada implementado. É compromisso de buscar, não condição de entrada |
+| 3 | Incentivar salvaguardas locais, como os protocolos bioculturais, e promover a formação de base sobre gestão e governança de dados, em termos técnicos e políticos, nas comunidades. | `consent.protocolReference` proposto (§5.3) | Campo a implementar; formação é a pendência ⑱ de [`proximosPassos.md`](../../tecnico/proximosPassos.md) |
+| | **B) Governança participativa** | | |
+| 4 | Garantir às comunidades poder de decisão em instâncias como o Comitê Gestor e o conselho consultivo, entre outras. | A comunidade decide sobre os seus dados, sem recurso a instância superior (§7.2) | Assento das comunidades na camada de arquitetura ([#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11)) |
+| 5 | Reconhecer povos e comunidades como sujeitos de direitos, apoiando-os para que conheçam e usem a legislação em sua própria defesa jurídica. | Marco legal reunido em §3.2 e §3.3 | Material de apoio em linguagem simples; liga-se à formação (3) |
+| | **C) Consentimento livre, prévio e informado** | | |
+| 6 | Obter o consentimento tanto para a entrada quanto para o acesso aos dados, de acordo com as normativas internacionais e nacionais. | "Sem CLPI, o registro não entra" (§2); consulta e acordo antes do registro (§5.4, estágios 1 e 2) | Campos de consentimento (§5.3). **Em aberto:** o que "entrada" exige quando a fonte é um artigo já publicado (abaixo) |
+| | **D) Ciências ancestrais** | | |
+| 7 | Reconhecer as ciências ancestrais e garantir a identificação dos guardiões e guardiãs de conhecimentos tradicionais. | Nomeação escolhida por cada pessoa (itens I-01 e I-02 dos [impactos](../../tecnico/impactos-na-arquitetura.md)) | ADR da identificação do detentor. Identificar não é expor: a pessoa pode preferir não ser nomeada |
+| 8 | Garantir a participação dos guardiões e guardiãs na governança e assegurar a soberania sobre os dados. | Uma unidade, um arquivo, um controlador (ADR-005) | Forma de participação ([#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11)) |
+| | **E) Soberania sobre os dados** | | |
+| 9 | Respeitar a soberania das comunidades e coletivos sobre seus dados, primários ou secundários. | Dado primário: a comunidade decide e retira (§7.2) | Dado secundário: a comunidade raramente opera a unidade que o guarda ([#23](https://github.com/edalcin/Arquitetura-BioCultural/issues/23)) |
+| 10 | Assegurar o direito de contestar, validar, complementar, corrigir ou retirar informações. | Validação comunitária (§5.7) e revogação (§5.4) | Onde nasce a correção de um artigo ([#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)); o que fazer num pedido de retirada ([#23](https://github.com/edalcin/Arquitetura-BioCultural/issues/23)) |
+| 11 | Respeitar a linguagem local e a soberania dos povos sobre os nomes de cada lugar. | Vocabulário próprio de cada membro (ADR-004, D2); língua do Relato (ADR-015, K5) | Nome de lugar na língua do povo não tem campo próprio |
+
+**Como entra na adesão.** A `care_declaration` do pedido de inscrição (ADR-006, E1) passa a ter estes compromissos como conteúdo de referência. São declaração de quem adere, avaliada pelo Comitê, nunca teste automático (ADR-006, E3).
+
+**O que fica em aberto.**
+
+- **Consentimento de entrada em fonte secundária.** O compromisso 6 admite duas leituras: (a) consentimento da comunidade antes de incluir qualquer registro, também os tirados de artigos; (b) o consentimento que a lei pedir para cada caso, já que o texto diz "de acordo com as normativas". A leitura (a) mudaria o funcionamento do BioCultDB. A arquitetura não escolhe: é pergunta ao Ponto-Focal, na questão [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57).
+- **Exigências operacionais.** A questão #14 citava também registrar quem acessou o quê e respeitar as marcas de sensibilidade. A proposta não as menciona. Seguem como exigências técnicas desta arquitetura (§5.2, §5.9), sem que se possa atribuí-las à oficina.
+- **Verificação.** O texto não diz como uma instância mostra que cumpre os compromissos, nem o que acontece se deixar de cumprir (§8.1, lacuna 15).
+
 ## 8. Implementação: do documento à prática
 
 ### 8.1 Lacunas abertas nesta proposta
@@ -652,6 +687,7 @@ Nomeadas, com responsável e o que falta. Nenhuma delas é hipotética: todas fo
 | 12 | **Distinção formal entre titularidade e posse** | ADR-003 | Campo que separe comunidade titular de operador da unidade quando forem partes distintas |
 | 13 | **SDK de referência para adesão** | Pluriverso | Reduz a barreira técnica de implementar o endpoint de harvest (CARE R2) |
 | 14 | **Auto-hospedagem dos documentos normativos citados** | Este repositório | Cópia local do *one-pager* da GIDA e demais fontes normativas — a página oficial já retornou HTTP 404 uma vez (§3.1) |
+| 15 | **Verificação dos compromissos de adesão** (§7.4) | Comitê | Ratificar o texto; dizer o que uma instância mostra para ser aceita e o que acontece no descumprimento; guardar no pedido a versão do texto aceita |
 
 ### 8.2 Sequência de adoção sugerida
 

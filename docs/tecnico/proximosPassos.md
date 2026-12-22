@@ -57,7 +57,10 @@ Custódia Local e Envio ao pluriverso, parada após a pesquisa — retomar pelo 
   [#8](https://github.com/edalcin/Arquitetura-BioCultural/issues/8),
   [#9](https://github.com/edalcin/Arquitetura-BioCultural/issues/9),
   [#10](https://github.com/edalcin/Arquitetura-BioCultural/issues/10),
-  [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11); informes #12 a #15.
+  [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11); informe [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12). Já respondidas entre reuniões: #13, #14 e #15 (vão para "Decisões entre reuniões" do resumo).
+- **Espera resposta de Sofia, fora da milestone:** [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57), consentimento para incluir informação
+  de artigo já publicado (compromisso 6). Uma das opções muda o BioCultDB.
+- **Domesticação e manejo (I-19):** pedir a Nivaldo acesso ao repositório dele, ainda privado, ou registrar o que a reunião concluiu.
 - **Depois:** o primeiro ciclo completo no formato novo — resumo, revisão de Sofia, Revisão das
   Issues (aplicação), impactos, episódio em `docs/Pesquisa/IA/uso-de-ia.md`.
 - **Depois de duas reuniões no formato novo:** comparar as medidas de M-10
@@ -72,7 +75,7 @@ Fonte: [`impactos-na-arquitetura.md`](impactos-na-arquitetura.md) §3 (plano mí
 1. **Escrever a ADR-018 — identificação do detentor.** Pronta: consome I-01, I-02, I-06, I-07,
    I-08 e I-16, todos confirmados. Antes, fechar as verificações do §4 do documento de impactos
    (número de segmentos do Decreto nº 8.750/2016; "agricultor tradicional"; lista de povos
-   indígenas, que espera [#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15)).
+   indígenas: a da FUNAI chegou, mas é de 1998 e reúne grafias; confirmar se basta).
    Destrava a Q3 da ADR-015, a pendência ① (§2) e a H-Q2 da ADR-016.
 2. **Depois da ADR-018:** emendas ao ADR-003, ao UDM e ao `CONTEXT.md` (entidade Coletivo,
    detentor sem enum de tipo, três estados de ausência de campo, verbete Comunidade Tradicional com
@@ -149,7 +152,7 @@ fecha sai desta tabela.
 | ⑩ | Onde mora o vídeo original | [#25](https://github.com/edalcin/Arquitetura-BioCultural/issues/25) | Mídia no BioCultRelatos (K8.4) |
 | ⑪ | `und` como estado transitório | Decisão técnica (§1.4) | Curadoria |
 | ⑫ | ADR-016 → *Aceito* | ④ e o Comitê | Endpoint de harvest |
-| ⑭ | Princípios mínimos que toda instância aceita | [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14); cinco princípios da oficina de 16/11 chegaram em 01/12 ([I-20](impactos-na-arquitetura.md#i-20--princípios-da-3ª-oficina-participativa-do-useflora)); falta saber se já são as regras de entrada (pergunta de volta em 14/12); conteúdo já tem casa em ADR-004 D3 e `propostaGovernanca.md` §5.11 | Admissão de membros |
+| ⑭ | Compromissos de adesão que toda instância aceita | Texto de referência em `propostaGovernanca.md` §7.4, proposto pelo Ponto-Focal ([#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14), fechada em 22/12; [I-20](impactos-na-arquitetura.md)). Falta: o alcance do consentimento de entrada em fonte secundária ([#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57)); ratificação e forma de verificar, do Comitê Federado (§8.1, lacuna 15) | Admissão de membros |
 | ⑮ | Composição da governança da arquitetura | [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11); convites em [#33](https://github.com/edalcin/Arquitetura-BioCultural/issues/33) | Entrada de novos participantes |
 | ⑯ | Sincronização assíncrona para baixa conectividade | Respondida pela visão Custódia Local e Envio (§1.5): sai daqui quando a ADR central for escrita | Uso em campo |
 | ⑰ | Auditoria dos prompts do BioCultDB contra envio de dado sensível a provedor externo de IA | Política escrita (`propostaGovernanca.md` §5.12, item 9); auditoria pendente no BioCultDB | Conformidade da extração por IA |

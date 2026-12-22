@@ -87,7 +87,7 @@ Substitui a persistência MongoDB por membro (ADR-001, D5 do ADR-004) por SQLite
 
 Complementa D3/D6 do ADR-004: define o protocolo self-service com fila de aprovação do Comitê Federado pelo qual uma instância nova (qualquer um dos quatro tipos de membro da v3.2) solicita entrada na federação — cadastro via URL-BASE, verificação técnica automática (anti-SSRF) como sinal não-bloqueante, e decisão humana obrigatória do Comitê.
 
-**Decisão:** Inscrição self-service com fila de aprovação do Comitê Federado; nenhuma admissão automática.
+**Decisão:** Inscrição self-service com fila de aprovação do Comitê Federado; nenhuma admissão automática. Desde 22/12/2026, a declaração de quem pede entrada tem como referência os [compromissos de adesão](../../Governanca/Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação).
 
 **[Leia o documento completo →](ADR-006-federation-membership-protocol.md)**
 

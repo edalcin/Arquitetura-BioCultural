@@ -49,9 +49,8 @@ Documentos de impactos por reunião:
 
 ## 1. Estado consolidado
 
-Situação em 2026-12-14, depois de três reuniões com o Ponto-Focal e da resposta dela na Issue
-[#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) (01/12, item I-20). Nenhum documento de arquitetura
-foi alterado por efeito delas até aqui. *Origem* é a reunião que criou o item; o documento de
+Situação em 2026-12-22, depois de três reuniões com o Ponto-Focal e das respostas dadas entre reuniões
+nas Issues [#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13), [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) e [#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15). Só o I-20 já alterou documentos de destino. *Origem* é a reunião que criou o item; o documento de
 impactos daquela reunião tem a análise. Referências ao destino são por seção ou ponto; o número de
 linha, quando aparece, é só dica.
 
@@ -72,11 +71,11 @@ linha, quando aparece, é só dica.
 | I-13 | Perfil de sensibilidade por coletivo | confirmado | emenda ao ADR-015 (K7) | — |
 | I-14 | Relato da comunidade sobre Evidência | aberto | — | [#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18) |
 | I-15 | Governança: composição e mandato | aberto | — | [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29) |
-| I-16 | Raiz legal com três grupos | confirmado | ADR-018; emenda ao CONTEXT.md e UDM | [#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) |
+| I-16 | Raiz legal com três grupos | confirmado | ADR-018; emenda ao CONTEXT.md e UDM | — ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) fechada) |
 | I-17 | Conflito entre coletivos | confirmado (parte aberta) | emenda ao ADR-015 (K3); requisito de relatórios de pendência | [#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27) |
 | I-18 | Incerteza declarada | confirmado (parte aberta) | emenda ao ADR-015 (K7); requisito de relatórios de pendência | [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) |
-| I-19 | Domesticação e manejo | aberto | — | [#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) |
-| I-20 | Princípios da 3ª oficina do UseFlora | aberto | — | [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) |
+| I-19 | Domesticação e manejo | aberto | — | — ([#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) fechada) |
+| I-20 | Compromissos de adesão à federação | confirmado (parte aberta) | ADR do detentor; emenda ao ADR-003 e UDM | [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57) |
 
 ```mermaid
 flowchart LR
@@ -259,7 +258,7 @@ flowchart LR
 - **Origem:** decisão 9 de 16/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-16-reuniao-sofia.md)); reafirmado em 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 16/09](../Governanca/Arquitetura/Reunioes/2026-09-16-impactos-reuniao-sofia.md) e [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
 - **Questão aberta:** [#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)
 - **Alimenta:** —
-- **Histórico:** 16/09 criado · 29/09 reafirmado · 03/10 questão aberta #18 · 01/12 reforçado pelo princípio 5 da oficina de 16/11 (I-20)
+- **Histórico:** 16/09 criado · 29/09 reafirmado · 03/10 questão aberta #18 · 01/12 reforçado pelo princípio 5 da oficina de 16/11 (I-20) · 22/12 reforçado pelos compromissos 9 e 10 (I-20)
 - **Leitura:** Se a comunidade corrige, contesta ou acrescenta sobre uma Evidência, o que produz é Relato. Não há onde ele nascer: a comunidade quase nunca tem Unidade Federada. É também o caminho pelo qual o BioCultDB toca dado primário. Ver §2.
 
 ### I-15 — Composição e mandato das camadas de governança
@@ -270,7 +269,7 @@ flowchart LR
 - **Origem:** decisão de 16/09 sobre camadas de governança ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-16-reuniao-sofia.md)); revista em 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 16/09](../Governanca/Arquitetura/Reunioes/2026-09-16-impactos-reuniao-sofia.md) e [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
 - **Questão aberta:** [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29)
 - **Alimenta:** —
-- **Histórico:** 16/09 criado · 29/09 convite a Viviane Kruel · 03/10 questões abertas #11, #12 e #29 · 01/12 reforçado pelos princípios 2 e 4 da oficina de 16/11 (I-20)
+- **Histórico:** 16/09 criado · 29/09 convite a Viviane Kruel · 03/10 questões abertas #11, #12 e #29 · 01/12 reforçado pelos princípios 2 e 4 da oficina de 16/11 (I-20) · 22/12 reforçado pelos compromissos 4 e 8 (I-20)
 - **Leitura:** A camada dos dados é das comunidades e está definida; as camadas da arquitetura e das ferramentas seguem sem composição, sem mandato e sem regra de formação. Hoje a camada de arquitetura é, de fato, uma reunião de duas pessoas. Em 29/09 Eduardo convidou Viviane Kruel como interlocutora de fontes primárias (BioCultRelatos).
 
 ### I-16 — Raiz legal com três grupos; listas não exaustivas
@@ -279,10 +278,10 @@ flowchart LR
 - **Tipo:** contradiz
 - **Destino:** `docs/tecnico/CONTEXT.md`, verbete **Comunidade Tradicional** ("Seu tipo vem da lista de 29 categorias do Decreto 8.750/2016"); `modelo-de-dados-unificado.md` §3 Entidades, linha **Fonte de Atribuição** ("Decreto 8.750/2016, 29 categorias"); linhas CONTEXT 127-128 e UDM 77 como dica
 - **Origem:** decisão 11 de 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
-- **Questão aberta:** [#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15)
+- **Questão aberta:** nenhuma ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) fechada em 04/10); a escolha da lista padrão é verificação da §4
 - **Alimenta:** ADR-018; emenda ao CONTEXT.md e UDM
-- **Histórico:** 29/09 criado · 03/10 questão #15 (lista de povos indígenas)
-- **Leitura:** A raiz tem dois níveis: o **grupo legal** da Lei nº 13.123/2015 (povos indígenas, povos e comunidades tradicionais, agricultores) e a **categoria**, tirada de lista de referência por grupo, cada uma com "outro". O Decreto nº 8.750/2016 é base, não lista fechada; o nº 8.772/2016 regulamenta a lei. Falta escolher a lista de povos indígenas (ISA, IBGE ou FUNAI).
+- **Histórico:** 29/09 criado · 03/10 questão #15 (lista de povos indígenas) · 04/10 lista da FUNAI recebida; #15 fechada · 22/12 registrado aqui
+- **Leitura:** A raiz tem dois níveis: o **grupo legal** da Lei nº 13.123/2015 (povos indígenas, povos e comunidades tradicionais, agricultores) e a **categoria**, tirada de lista de referência por grupo, cada uma com "outro". O Decreto nº 8.750/2016 é base, não lista fechada; o nº 8.772/2016 regulamenta a lei. A lista da FUNAI chegou (*Boletim do Museu do Índio*, Documentação nº 8, 1998); ver na §4 o que ela resolve e o que não resolve.
 
 ### I-17 — Conflito entre coletivos: o privado prevalece (embargo)
 
@@ -312,28 +311,28 @@ flowchart LR
 - **Tipo:** abre
 - **Destino:** nenhum documento hoje
 - **Origem:** discussão de 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
-- **Questão aberta:** [#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13)
+- **Questão aberta:** nenhuma ([#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) fechada em 14/12)
 - **Alimenta:** —
-- **Histórico:** 29/09 criado · 03/10 questão aberta #13
-- **Leitura:** Evidência da relação entre grupos e plantas numa escala de tempo longa, diferente da evidência de uso. Nenhum documento de arquitetura a modela. Insumo conhecido: o UseFlora troca indicadores por categorias. Espera a reunião com Nivaldo e Carol.
+- **Histórico:** 29/09 criado · 03/10 questão aberta #13 · 14/12 reunião de Eduardo com Nivaldo e Carol noticiada; #13 fechada
+- **Leitura:** Evidência da relação entre grupos e plantas numa escala de tempo longa, diferente da evidência de uso. Nenhum documento de arquitetura a modela. Insumo conhecido: o UseFlora troca indicadores por categorias. A reunião com Nivaldo e Carol aconteceu; Nivaldo abriu um repositório próprio para o tema, ainda privado ([notícia de 14/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/13)). O item segue aberto: nada do conteúdo chegou à arquitetura. Espera o material de Nivaldo ou um relato da reunião.
 
-### I-20 — Princípios da 3ª oficina participativa do UseFlora
+### I-20 — Compromissos de adesão à federação (3ª oficina do UseFlora)
 
-- **Situação:** aberto
-- **Tipo:** acrescenta; abre — princípios, ainda não as regras mínimas de adesão
-- **Destino:** ADR-004 (D3, regras de adesão); ADR-006 (protocolo de adesão à federação); ADR-015 (consentimento); `propostaGovernanca.md` §5.11 e §8.1, item 13; `proximosPassos.md` ⑭
-- **Origem:** oficina de 16/11 no Congresso Brasileiro de Etnobiologia, com o Comitê Gestor do UseFlora e lideranças e pesquisadores das ciências ancestrais; trazida por Sofia (Ponto-Focal) na [Issue #14, comentário de 01/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7308364085). Resposta entre reuniões: entra em "Decisões entre reuniões" do próximo resumo.
-- **Questão aberta:** [#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) — se os princípios já valem como as regras mínimas ou se o Comitê Gestor ainda vai detalhá-las
-- **Alimenta:** —
-- **Histórico:** 01/12 criado a partir da resposta na #14 · 14/12 registrado; pergunta de volta em rascunho
-- **Leitura:** Cinco princípios, na ordem da [sistematização](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7308364085):
-  1. **Territórios e maretórios no centro** — salvaguardas locais, "incluindo protocolos bioculturais"; formação de base nas comunidades; vínculo com a Plataforma de Territórios Tradicionais. Novo para a arquitetura: nenhum documento modela protocolo biocultural nem esse vínculo.
-  2. **Governança participativa** "com poder de tomada de decisão, não apenas consultiva" — Comitê Gestor, conselho consultivo e outras instâncias. Reforça I-15: as camadas seguem sem mandato.
-  3. **Consentimento livre, prévio e informado** "tanto para o acesso quanto para a entrada de dados". Hoje o CLPI aparece como condição de publicação (ADR-004, BioCultRelatos antes de `visibility: public`); a oficina o põe também **na entrada**, antes de o registro existir.
-  4. **Reconhecimento das ciências ancestrais** — identificar guardiões e guardiãs, garantir sua participação na governança e a soberania sobre os dados. Liga-se a I-15 e à Câmara Setorial dos Guardiões citada em I-18.
-  5. **Soberania sobre os dados, primários ou secundários** — "contestar, validar e complementar as informações (e também corrigir ou retirar)"; soberania sobre os nomes de cada lugar. Contestar e complementar dado secundário é o caso de I-14 (Relato sobre Evidência, §2); retirar liga-se a I-05; os nomes locais tocam os rótulos do BioCultTermos (SKOS-XL).
+- **Situação:** confirmado — texto de referência já no destino; parte aberta: ratificação pelo Comitê Federado, verificação do cumprimento e alcance do compromisso 6
+- **Tipo:** acrescenta; fecha a pendência ⑭ quanto ao conteúdo
+- **Destino:** `propostaGovernanca.md` §7.4 (texto e leitura técnica, compromisso a compromisso), §6.1 e §8.1, lacuna 15; notas de 22/12 na ADR-004 (D3) e na ADR-006 (E1); `CONTEXT.md`, verbete **Compromissos de Adesão**
+- **Origem:** oficina de 16/11 no Congresso Brasileiro de Etnobiologia, com o Comitê Gestor do UseFlora e lideranças e pesquisadores das ciências ancestrais; princípios na [Issue #14, comentário de 01/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7308364085); regras propostas por Sofia (Ponto-Focal) no [comentário de 22/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7962198265). Resposta entre reuniões: entra em "Decisões entre reuniões" do próximo resumo.
+- **Questão aberta:** [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57), sobre o compromisso 6 ([#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) fechada em 22/12)
+- **Alimenta:** ADR do detentor (compromissos 7 e 11); emenda ao ADR-003 e UDM (1, 3, 6 e 11)
+- **Histórico:** 01/12 criado a partir da resposta na #14 · 14/12 registrado; pergunta de volta feita · 22/12 princípios transformados em onze regras; #14 fechada; destino alterado; questão aberta #57
+- **Leitura:** Sofia respondeu à pergunta de 14/12 com "um exercício de transformar os princípios em regras" e encerrou a questão "por ora", com possíveis complementações. É proposta do Ponto-Focal; o comentário não diz que o Comitê Gestor aprovou esta redação. O que muda na arquitetura:
+  - **Territórios e maretórios (1 a 3).** A interoperabilidade com a Plataforma de Territórios Tradicionais já está desenhada no C4, sem implementação. Maretório e protocolo biocultural não têm campo no modelo de dados.
+  - **Governança participativa (4 e 5).** Reforça I-15: a camada de arquitetura ainda não tem assento das comunidades.
+  - **Consentimento (6).** "Tanto para a entrada quanto para o acesso". Coincide com `propostaGovernanca.md` §2; a ADR-004 só o exige antes de publicar. **Duas leituras** para fonte secundária: consentimento da comunidade antes de incluir qualquer registro tirado de artigo, ou o que a lei pedir em cada caso. A primeira mudaria o funcionamento do BioCultDB. Não vira regra: é a pergunta da [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57).
+  - **Ciências ancestrais (7 e 8).** Identificar guardiões e guardiãs convive com I-01 e I-08: a pessoa escolhe como é nomeada, e o nome real pode não existir no banco.
+  - **Soberania (9 a 11).** Vale para dado secundário. Contestar e corrigir artigo é I-14 ([#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)); retirar é [#23](https://github.com/edalcin/Arquitetura-BioCultural/issues/23). Nome de lugar na língua do povo não tem campo.
 
-  São diretrizes. A Issue #14 pede regras que cada instalação aceita para entrar (registrar acesso, respeitar marcas de sensibilidade, consentimento revogável); os princípios 3 e 5 cobrem parte disso, mas não dizem como verificar a adesão.
+  A proposta não cita registro de acesso nem marcas de sensibilidade, exemplos dados na #14: seguem como exigência técnica da arquitetura, não como regra vinda da oficina.
 
 ---
 
@@ -377,14 +376,14 @@ Registrado como proposta. **Nada disto foi feito.** Situação em 2026-10-03. A 
 
 | Documento | Conteúdo | Itens que consome | Pronto para escrever? | Bloqueado por |
 |---|---|---|---|---|
-| **ADR-018 — Identificação do detentor** | Grupo legal da Lei nº 13.123 e categoria por lista não exaustiva; coletivo obrigatório, hierarquia opcional, pertencimento N:N, autodenominação; campo de quem compartilhou; três formas de nomeação, uma por pessoa; nome real opcional na persistência | I-01, I-02, I-06, I-07, I-08, I-16 | **Sim** — todos confirmados até 29/09 | [#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) (lista de povos indígenas, só para a categoria) |
+| **ADR-018 — Identificação do detentor** | Grupo legal da Lei nº 13.123 e categoria por lista não exaustiva; coletivo obrigatório, hierarquia opcional, pertencimento N:N, autodenominação; campo de quem compartilhou; três formas de nomeação, uma por pessoa; nome real opcional na persistência | I-01, I-02, I-06, I-07, I-08, I-16 | **Sim** — todos confirmados até 29/09 | — (escolha da lista de povos indígenas na §4, só para a categoria) |
 | **ADR-019 — Sagrado como dimensão, não nível** | Existência publicável × conteúdo protegido; sagrado e secreto independentes (quatro células); default privado na dúvida; supressão retroativa e liberação a pedido; sigilo por campo | I-03, I-04, I-11 | **Não** — espera o vocabulário sagrado × sigilo e a decisão sobre I-04 | [#9](https://github.com/edalcin/Arquitetura-BioCultural/issues/9), [#10](https://github.com/edalcin/Arquitetura-BioCultural/issues/10) |
 | Emenda à **ADR-015** | K8.3 (supressão individual); Q1 do K1 (detentor coletivo); K3 (eixo entre coletivos); K7 (linha de Evidência sagrada, perfil por coletivo, incerteza declarada); K4 (princípio da etiqueta, não o conjunto) | I-05, I-06, I-11, I-12, I-13, I-17, I-18 | Em parte — I-05 espera interlocutor de fontes primárias | [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#24](https://github.com/edalcin/Arquitetura-BioCultural/issues/24), [#25](https://github.com/edalcin/Arquitetura-BioCultural/issues/25), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29), [#20](https://github.com/edalcin/Arquitetura-BioCultural/issues/20), [#21](https://github.com/edalcin/Arquitetura-BioCultural/issues/21), [#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27), [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) |
 | Emenda ao **`contrato-harvest.md`** | §3 `holderPeople` estruturado; §4.1 escala sem `sacred`; §5 namespace no `id`; §8 baixa das pendências ① e ② | I-02, I-03, I-07, I-12 | Depois da ADR-018 e da ADR-019 | [#20](https://github.com/edalcin/Arquitetura-BioCultural/issues/20), [#21](https://github.com/edalcin/Arquitetura-BioCultural/issues/21) (§5, rótulos) |
-| Emenda ao **ADR-003**, ao **UDM** e ao **`docs/tecnico/CONTEXT.md`** | Entidade `Coletivo`; `detentor` sem enum de tipo; três estados de ausência de campo; verbete **Comunidade Tradicional** com três grupos | I-06, I-07, I-08, I-16 | Depois da ADR-018 | [#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) |
+| Emenda ao **ADR-003**, ao **UDM** e ao **`docs/tecnico/CONTEXT.md`** | Entidade `Coletivo`; `detentor` sem enum de tipo; três estados de ausência de campo; verbete **Comunidade Tradicional** com três grupos | I-06, I-07, I-08, I-16 | Depois da ADR-018 | — |
 | Requisito, sem ADR | Relatórios de pendência por coletivo, com três entradas: sem decisão, embargado, incerto → `proximosPassos.md` do BioCultDB e do BioCultRelatos | I-09, I-17, I-18 | Sim | [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) (quem recebe o relatório) |
 
-Ficam de fora do plano por não terem resposta: **I-14** ([#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)), **I-15** ([#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29)), **I-19** ([#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13)) e a parte de **I-17** entre
+Ficam de fora do plano por não terem resposta: **I-14** ([#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)), **I-15** ([#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29)), **I-19** (espera o material de Nivaldo) e a parte de **I-17** entre
 unidades ([#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27)).
 
 ---
@@ -396,8 +395,12 @@ unidades ([#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [
   Conferir no texto do decreto antes de escrever a ADR-018.
 - **"Agricultor tradicional" × "agricultor familiar".** Sofia disse "agricultores familiares" em 29/09;
   a Lei nº 13.123/2015, art. 2º, usa *agricultor tradicional*. Conferir antes de citar.
-- **Lista de referência de povos indígenas.** ISA, IBGE (Censo 2022) ou FUNAI — Viviane circula o dado
-  da FUNAI. Escolher a lista padrão para I-16 ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15)).
+- **Lista de referência de povos indígenas.** A da FUNAI chegou em 04/10 ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15)):
+  MONTEIRO; BRASIL, *Listagem dos nomes dos povos indígenas no Brasil*, Boletim do Museu do Índio,
+  Documentação nº 8, dez. 1998 ([PDF](../Governanca/referencias/BOLETIM_DO_MUSEU_DO_INDIO___DOCUMENTACAO___N.8.pdf)).
+  São 2.732 **grafias**, com remissão à forma adotada, tiradas de 11 trabalhos: serve para reconhecer nomes variantes.
+  Não é lista dos povos atuais, e o próprio texto se apresenta como proposta a ser discutida.
+  Confirmar com a gestão, ao escrever a ADR do detentor, se ela basta ou se a lista padrão é a do ISA ou a do IBGE (Censo 2022).
 - **`community: null`.** O `planoPropostaGovernanca.md` (Etapa 3, item §5.1 Titularidade) prescreve `community: null` + rótulo de
   atribuição incompleta para CTA de origem não identificável. É exatamente o **nulo silencioso** que o
   UDM §5 e o `contrato-harvest.md` §3 (parágrafo final, "Campo ausente e campo retido são coisas diferentes") proíbem, e contraria a redação afirmativa exigida por

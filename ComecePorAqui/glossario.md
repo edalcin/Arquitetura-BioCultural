@@ -61,6 +61,9 @@ O encontro em que se respondem as questões de desenho da arquitetura, enquanto 
 **Comitê Federado**
 O corpo futuro que decidirá a admissão de membros e as regras comuns. Ainda não foi constituído. Definição oficial: [CONTEXT.md](../docs/tecnico/CONTEXT.md).
 
+**Compromissos de adesão**
+O que uma iniciativa ou comunidade promete ao entrar na federação (o conjunto de instalações ligadas entre si): por exemplo, obter o consentimento e respeitar o direito de corrigir ou retirar informações. São onze, propostos por Sofia Zank a partir da oficina do UseFlora de 16/11/2026. Leia o [texto completo](../docs/Governanca/Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação).
+
 **Questão (Issue)**
 Uma pergunta que espera resposta, aberta como página no GitHub, com número fixo. Definição oficial: [CONTEXT.md](../docs/tecnico/CONTEXT.md). Veja [Como usar o GitHub](guia-github.md).
 
