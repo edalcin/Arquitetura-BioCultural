@@ -32,7 +32,7 @@ Este arquivo é só o índice e as regras; ele cresce uma linha por dia.
 | 2026-12-07 | 1 | P-0035 | [`prompts/2026/2026-12-07.md`](prompts/2026/2026-12-07.md) |
 | 2026-12-13 | 1 | P-0036 a P-0037 | [`prompts/2026/2026-12-13.md`](prompts/2026/2026-12-13.md) |
 | 2026-12-14 | 1 | P-0038 a P-0041 | [`prompts/2026/2026-12-14.md`](prompts/2026/2026-12-14.md) |
-| 2026-12-22 | 1 | P-0042 a P-0043 | [`prompts/2026/2026-12-22.md`](prompts/2026/2026-12-22.md) |
+| 2026-12-22 | 1 | P-0042 a P-0047 | [`prompts/2026/2026-12-22.md`](prompts/2026/2026-12-22.md) |
 
 ## Regras
 

@@ -95,10 +95,11 @@ completa, sem data.
 
 Já respondidas nas próprias questões, só para conhecimento:
 
-- [#13][i13] Domesticação e manejo: Eduardo se reuniu com Nivaldo e Carol.
+- [#13][i13] Domesticação e manejo: Eduardo se reuniu com Nivaldo e Carol em 26/10;
+  o resumo está em revisão pelos dois. A conversa continua na [#59][i59].
 - [#14][i14] Regras para entrar na federação: a sua proposta de 22/12, com onze compromissos, entrou
   na [proposta de governança](../../Proposta/propostaGovernanca.md#74-compromissos-de-adesão-à-federação).
-- [#15][i15] Lista de povos indígenas da FUNAI: recebida.
+- [#15][i15] Lista de povos indígenas da FUNAI: recebida; falta escolher a lista de referência ([#58][i58]).
 
 ## Para levar às comunidades
 
@@ -118,7 +119,8 @@ Abertas, com número, esperando vez — nenhuma se perde:
   ([#16][i16]); "não tenho certeza" e o sagrado ([#17][i17]); correção de artigo pela comunidade
   ([#18][i18]); rótulos — levantamento, tipos de restrição e quem muda ([#19][i19], [#20][i20],
   [#21][i21]); contato para mudar de ideia ([#22][i22]); retirada do banco a pedido ([#23][i23]);
-  consentimento para informação de artigo já publicado ([#57][i57]).
+  consentimento para informação de artigo já publicado ([#57][i57]); lista de nomes de povos indígenas
+  ([#58][i58]); evidências de manejo e domesticação ([#59][i59]).
 - **Esperam quem responda pelas fontes primárias:** edição e guarda de vídeo ([#24][i24],
   [#25][i25]).
 - **Atos de gestão de Eduardo:** [lista][gestao].
@@ -155,3 +157,5 @@ ficou como [retrato](2026-10-03-retrato-pauta-formato-antigo.md).
 [i28]: https://github.com/edalcin/Arquitetura-BioCultural/issues/28
 [i29]: https://github.com/edalcin/Arquitetura-BioCultural/issues/29
 [i57]: https://github.com/edalcin/Arquitetura-BioCultural/issues/57
+[i58]: https://github.com/edalcin/Arquitetura-BioCultural/issues/58
+[i59]: https://github.com/edalcin/Arquitetura-BioCultural/issues/59

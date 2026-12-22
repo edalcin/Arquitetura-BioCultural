@@ -436,6 +436,8 @@ Ao criar um novo ADR, utilize o seguinte template:
 | 2026-10-28 | ADR-020 | Adoção do Open Knowledge Format (OKF) v0.2 na documentação |
 | 2026-11-01 | ADR-021 | Escopo de implementação: BioCultDB + BioCultTermos implementados; demais unidades como propostas |
 
+**Números reservados, ainda sem documento:** ADR-019 (sagrado como dimensão) e ADR-022 (identificação do detentor; até 03/10/2026 citada como ADR-018). O próximo número livre é o 023. Reserva e situação em [`impactos-na-arquitetura.md`](../impactos-na-arquitetura.md) §3.
+
 ---
 
 **Última atualização:** Outubro 2026

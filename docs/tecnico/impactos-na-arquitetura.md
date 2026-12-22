@@ -56,14 +56,14 @@ linha, quando aparece, é só dica.
 
 | Item | Título curto | Situação | Alimenta | Questão aberta |
 |---|---|---|---|---|
-| I-01 | Nomeação da pessoa que compartilha | confirmado | ADR-018 | — |
-| I-02 | Formato do detentor individual | confirmado | ADR-018; emenda ao contrato-harvest | — |
+| I-01 | Nomeação da pessoa que compartilha | confirmado | ADR-022 | — |
+| I-02 | Formato do detentor individual | confirmado | ADR-022; emenda ao contrato-harvest | — |
 | I-03 | Sagrado não é privado | confirmado (parte aberta) | ADR-019; emenda ao contrato-harvest (§4.1) | [#10](https://github.com/edalcin/Arquitetura-BioCultural/issues/10), [#26](https://github.com/edalcin/Arquitetura-BioCultural/issues/26) |
 | I-04 | Conteúdo sagrado de artigo | em revisão | ADR-019 | [#9](https://github.com/edalcin/Arquitetura-BioCultural/issues/9) |
 | I-05 | Sai a pessoa, não o vídeo | fora do canal | emenda ao ADR-015 (K8.3) | [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#24](https://github.com/edalcin/Arquitetura-BioCultural/issues/24), [#25](https://github.com/edalcin/Arquitetura-BioCultural/issues/25), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29) |
-| I-06 | Detentor é coletivo | confirmado | ADR-018; emenda ao ADR-015 (K1, Q1); emenda ao ADR-003, UDM e CONTEXT.md | — |
-| I-07 | Coletivo é entidade | confirmado | ADR-018; emenda ao contrato-harvest (§3); emenda ao ADR-003 e UDM | — |
-| I-08 | Nome real opcional | confirmado | ADR-018; emenda ao ADR-003 e UDM | — |
+| I-06 | Detentor é coletivo | confirmado | ADR-022; emenda ao ADR-015 (K1, Q1); emenda ao ADR-003, UDM e CONTEXT.md | — |
+| I-07 | Coletivo é entidade | confirmado | ADR-022; emenda ao contrato-harvest (§3); emenda ao ADR-003 e UDM | — |
+| I-08 | Nome real opcional | confirmado | ADR-022; emenda ao ADR-003 e UDM | — |
 | I-09 | Relatórios de pendência | confirmado | requisito sem ADR (`proximosPassos.md` do BioCultDB e do BioCultRelatos) | [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) |
 | I-10 | Rótulo afirmativo de detentor não identificado | confirmado | — | — |
 | I-11 | Default privado na dúvida | confirmado | ADR-019; emenda ao ADR-015 (K7) | — |
@@ -71,11 +71,11 @@ linha, quando aparece, é só dica.
 | I-13 | Perfil de sensibilidade por coletivo | confirmado | emenda ao ADR-015 (K7) | — |
 | I-14 | Relato da comunidade sobre Evidência | aberto | — | [#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18) |
 | I-15 | Governança: composição e mandato | aberto | — | [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29) |
-| I-16 | Raiz legal com três grupos | confirmado | ADR-018; emenda ao CONTEXT.md e UDM | — ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) fechada) |
+| I-16 | Raiz legal com três grupos | confirmado | ADR-022; emenda ao CONTEXT.md e UDM | [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58) |
 | I-17 | Conflito entre coletivos | confirmado (parte aberta) | emenda ao ADR-015 (K3); requisito de relatórios de pendência | [#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27) |
 | I-18 | Incerteza declarada | confirmado (parte aberta) | emenda ao ADR-015 (K7); requisito de relatórios de pendência | [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) |
-| I-19 | Domesticação e manejo | aberto | — | — ([#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) fechada) |
-| I-20 | Compromissos de adesão à federação | confirmado (parte aberta) | ADR do detentor; emenda ao ADR-003 e UDM | [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57) |
+| I-19 | Domesticação e manejo | aberto | — | [#59](https://github.com/edalcin/Arquitetura-BioCultural/issues/59) |
+| I-20 | Compromissos de adesão à federação | confirmado (parte aberta) | ADR-022; emenda ao ADR-003 e UDM | [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57) |
 
 ```mermaid
 flowchart LR
@@ -114,7 +114,7 @@ flowchart LR
 - **Destino:** ADR-015, "O que esta ADR não decide", Q3 ("Como identificar o detentor sem expor a pessoa?"); `proximosPassos.md` §2 ① ("Como identificar o detentor sem expor a pessoa"); `contrato-harvest.md` §8, pendência ① (`ADR-016`, H-Q2); linha 418 da ADR-015 como dica
 - **Origem:** decisões 2 e 3 de 18/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-18-reuniao-sofia.md)); variação por assunto fechada pela decisão 10 de 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 18/09](../Governanca/Arquitetura/Reunioes/2026-09-18-impactos-reuniao-sofia.md) e [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
 - **Questão aberta:** — (relacionada: [#22](https://github.com/edalcin/Arquitetura-BioCultural/issues/22))
-- **Alimenta:** ADR-018
+- **Alimenta:** ADR-022
 - **Histórico:** 18/09 criado · 29/09 confirmado (nomeação não varia por assunto)
 - **Leitura:** Três formas de nomeação da pessoa que compartilha: nome verdadeiro, pseudônimo escolhido por ela, pseudônimo gerado pelo sistema. A escolha é por pessoa, não por assunto (29/09), e a exibição varia por público. Fecha o cardápio de opções; o valor por pessoa continua sendo consentimento, registro a registro. Relacionada: [#22](https://github.com/edalcin/Arquitetura-BioCultural/issues/22) (contato para mudar de ideia).
 
@@ -125,9 +125,9 @@ flowchart LR
 - **Destino:** `contrato-harvest.md` §8, pendência ① ("Formato do detentor individual — nome protegido, atribuição só coletiva, ou pseudônimo escolhido pela própria pessoa"); `ADR-016`, "O que esta ADR não decide", H-Q2 ("Formato do detentor individual em `holderPeople`"); linhas 250 e 132 como dica
 - **Origem:** decisões 2 e 3 de 18/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-18-reuniao-sofia.md)); análise em [impactos de 18/09](../Governanca/Arquitetura/Reunioes/2026-09-18-impactos-reuniao-sofia.md)
 - **Questão aberta:** —
-- **Alimenta:** ADR-018; emenda ao contrato-harvest
+- **Alimenta:** ADR-022; emenda ao contrato-harvest
 - **Histórico:** 18/09 criado · 29/09 confirmado
-- **Leitura:** Resolvido junto com I-01: o pseudônimo, antes só recomendado, passa a ser uma das três formas de nomeação. O campo do detentor individual pode entrar no payload quando a ADR-018 for escrita. Baixa as pendências ① e ② do contrato.
+- **Leitura:** Resolvido junto com I-01: o pseudônimo, antes só recomendado, passa a ser uma das três formas de nomeação. O campo do detentor individual pode entrar no payload quando a ADR-022 for escrita. Baixa as pendências ① e ② do contrato.
 
 ### I-03 — `sacred` não equivale a `private`; existência publicável
 
@@ -169,7 +169,7 @@ flowchart LR
 - **Destino:** `modelo-de-dados-unificado.md` §4 Documento canônico (`"detentor": { "tipo": "coletivo", // individual | coletivo`); ADR-015, K1, Q1 ("Existe detentor identificável — pessoa ou coletivo nomeado…") e K2, item 1 ("Detentor — pessoa ou coletivo, com sua comunidade"); `docs/tecnico/CONTEXT.md`, verbete **Relato** ("um detentor (pessoa ou coletivo)"); linhas UDM 155, ADR-015 156 e 178, CONTEXT 84-90 como dica
 - **Origem:** decisão 1 de 18/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-18-reuniao-sofia.md)); análise em [impactos de 18/09](../Governanca/Arquitetura/Reunioes/2026-09-18-impactos-reuniao-sofia.md)
 - **Questão aberta:** —
-- **Alimenta:** ADR-018; emenda ao ADR-015 (K1, Q1); emenda ao ADR-003, UDM e CONTEXT.md
+- **Alimenta:** ADR-022; emenda ao ADR-015 (K1, Q1); emenda ao ADR-003, UDM e CONTEXT.md
 - **Histórico:** 18/09 criado
 - **Leitura:** O Conhecimento é coletivo por lei, então o detentor é sempre um Coletivo. Quem compartilhou é campo adicional e opcional (`compartilhadoPor`), e nunca substitui o vínculo com o coletivo: até a benzedeira isolada pertence ao coletivo das benzedeiras. Cai o discriminador `tipo`. Reescreve a Q1 do K1 e o verbete **Relato**.
 
@@ -180,7 +180,7 @@ flowchart LR
 - **Destino:** ADR-003, §1 "Registro Principal", bloco `community` ("`community: { name, ethnicity, language }`", objeto plano); `contrato-harvest.md` §3, campo `holderPeople` (tipo string); `docs/tecnico/CONTEXT.md`, verbete **Fonte de Atribuição** ("Tem sempre um **tipo** e um **nome**"); linhas ADR-003 312-316, contrato 63 e CONTEXT 120 como dica
 - **Origem:** decisões 5, 6 e 7 de 18/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-18-reuniao-sofia.md)); "segmento" confirmado em 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 18/09](../Governanca/Arquitetura/Reunioes/2026-09-18-impactos-reuniao-sofia.md)
 - **Questão aberta:** —
-- **Alimenta:** ADR-018; emenda ao contrato-harvest (§3); emenda ao ADR-003 e UDM
+- **Alimenta:** ADR-022; emenda ao contrato-harvest (§3); emenda ao ADR-003 e UDM
 - **Histórico:** 18/09 criado · 29/09 confirmado ("segmento" é a categoria legal)
 - **Leitura:** Entidade `Coletivo`: categoria legal obrigatória, autodenominação com referência ao termo legal, hierarquia opcional, pertencimento N:N com pessoa. `holderPeople` precisa carregar ao menos o identificador da categoria legal: muda a **forma** do contrato. Sofia chamou o nível mínimo de "segmento" (28/09) e confirmou, em 29/09, que é a categoria do Decreto nº 8.750/2016.
 
@@ -191,7 +191,7 @@ flowchart LR
 - **Destino:** ADR-003, §1 "Registro Principal", bloco `informants` ("`anonymized: true // Não incluir nome`") e `permissions.hiddenFields` ("`[\"location.coordinates\", \"community.name\"]`"); `modelo-de-dados-unificado.md` §5 ("campo ausente ≠ campo retido"); linhas ADR-003 346-352 e 407 como dica
 - **Origem:** decisão 3 de 18/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-18-reuniao-sofia.md)); análise em [impactos de 18/09](../Governanca/Arquitetura/Reunioes/2026-09-18-impactos-reuniao-sofia.md)
 - **Questão aberta:** — (relacionada: [#22](https://github.com/edalcin/Arquitetura-BioCultural/issues/22))
-- **Alimenta:** ADR-018; emenda ao ADR-003 e UDM
+- **Alimenta:** ADR-022; emenda ao ADR-003 e UDM
 - **Histórico:** 18/09 criado
 - **Leitura:** Há quem recuse o armazenamento, não só a exibição. O nome real deixa de ser obrigatório-com-máscara e passa a opcional na própria persistência. A regra "ausente ≠ retido" ganha três estados: ausente por não se ter, retido por decisão de acesso, nunca gravado por escolha da pessoa. Não-identificação é proteção contra dano. Relacionada: [#22](https://github.com/edalcin/Arquitetura-BioCultural/issues/22).
 
@@ -278,9 +278,9 @@ flowchart LR
 - **Tipo:** contradiz
 - **Destino:** `docs/tecnico/CONTEXT.md`, verbete **Comunidade Tradicional** ("Seu tipo vem da lista de 29 categorias do Decreto 8.750/2016"); `modelo-de-dados-unificado.md` §3 Entidades, linha **Fonte de Atribuição** ("Decreto 8.750/2016, 29 categorias"); linhas CONTEXT 127-128 e UDM 77 como dica
 - **Origem:** decisão 11 de 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
-- **Questão aberta:** nenhuma ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) fechada em 04/10); a escolha da lista padrão é verificação da §4
-- **Alimenta:** ADR-018; emenda ao CONTEXT.md e UDM
-- **Histórico:** 29/09 criado · 03/10 questão #15 (lista de povos indígenas) · 04/10 lista da FUNAI recebida; #15 fechada · 22/12 registrado aqui
+- **Questão aberta:** [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58), a escolha da lista de referência ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15) fechada em 04/10)
+- **Alimenta:** ADR-022; emenda ao CONTEXT.md e UDM
+- **Histórico:** 29/09 criado · 03/10 questão #15 (lista de povos indígenas) · 04/10 lista da FUNAI recebida; #15 fechada · 22/12 registrado aqui; questão aberta #58
 - **Leitura:** A raiz tem dois níveis: o **grupo legal** da Lei nº 13.123/2015 (povos indígenas, povos e comunidades tradicionais, agricultores) e a **categoria**, tirada de lista de referência por grupo, cada uma com "outro". O Decreto nº 8.750/2016 é base, não lista fechada; o nº 8.772/2016 regulamenta a lei. A lista da FUNAI chegou (*Boletim do Museu do Índio*, Documentação nº 8, 1998); ver na §4 o que ela resolve e o que não resolve.
 
 ### I-17 — Conflito entre coletivos: o privado prevalece (embargo)
@@ -307,14 +307,14 @@ flowchart LR
 
 ### I-19 — Evidência de domesticação e manejo
 
-- **Situação:** aberto
+- **Situação:** aberto — em reflexão, sem decisão
 - **Tipo:** abre
-- **Destino:** nenhum documento hoje
+- **Destino:** nenhum documento hoje; a gestão tende a um ajuste no BioCultDB
 - **Origem:** discussão de 29/09 ([resumo](../Governanca/Arquitetura/Reunioes/2026-09-29-reuniao-sofia.md)); análise em [impactos de 29/09](../Governanca/Arquitetura/Reunioes/2026-09-29-impactos-reuniao-sofia.md)
-- **Questão aberta:** nenhuma ([#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) fechada em 14/12)
+- **Questão aberta:** [#59](https://github.com/edalcin/Arquitetura-BioCultural/issues/59) (a [#13](https://github.com/edalcin/Arquitetura-BioCultural/issues/13) foi fechada em 14/12)
 - **Alimenta:** —
-- **Histórico:** 29/09 criado · 03/10 questão aberta #13 · 14/12 reunião de Eduardo com Nivaldo e Carol noticiada; #13 fechada
-- **Leitura:** Evidência da relação entre grupos e plantas numa escala de tempo longa, diferente da evidência de uso. Nenhum documento de arquitetura a modela. Insumo conhecido: o UseFlora troca indicadores por categorias. A reunião com Nivaldo e Carol aconteceu; Nivaldo abriu um repositório próprio para o tema, ainda privado ([notícia de 14/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/13)). O item segue aberto: nada do conteúdo chegou à arquitetura. Espera o material de Nivaldo ou um relato da reunião.
+- **Histórico:** 29/09 criado · 03/10 questão aberta #13 · 26/10 reunião de Eduardo com Nivaldo Peroni e Carolina Levis · 14/12 #13 fechada · 22/12 questão aberta #59; resumo da reunião em revisão pelos participantes
+- **Leitura:** Evidência da relação entre grupos e plantas numa escala de tempo longa, diferente da evidência de uso. Nenhum documento de arquitetura a modela. Insumo conhecido: o UseFlora troca indicadores por categorias. A posição da gestão é que, por virem de artigos científicos publicados, essas evidências pediriam um ajuste no BioCultDB; é tendência, não decisão. O conteúdo da reunião de 26/10 só entra aqui depois que Nivaldo e Carolina revisarem e aprovarem o resumo.
 
 ### I-20 — Compromissos de adesão à federação (3ª oficina do UseFlora)
 
@@ -323,7 +323,7 @@ flowchart LR
 - **Destino:** `propostaGovernanca.md` §7.4 (texto e leitura técnica, compromisso a compromisso), §6.1 e §8.1, lacuna 15; notas de 22/12 na ADR-004 (D3) e na ADR-006 (E1); `CONTEXT.md`, verbete **Compromissos de Adesão**
 - **Origem:** oficina de 16/11 no Congresso Brasileiro de Etnobiologia, com o Comitê Gestor do UseFlora e lideranças e pesquisadores das ciências ancestrais; princípios na [Issue #14, comentário de 01/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7308364085); regras propostas por Sofia (Ponto-Focal) no [comentário de 22/12](https://github.com/edalcin/Arquitetura-BioCultural/issues/14#issuecomment-7962198265). Resposta entre reuniões: entra em "Decisões entre reuniões" do próximo resumo.
 - **Questão aberta:** [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57), sobre o compromisso 6 ([#14](https://github.com/edalcin/Arquitetura-BioCultural/issues/14) fechada em 22/12)
-- **Alimenta:** ADR do detentor (compromissos 7 e 11); emenda ao ADR-003 e UDM (1, 3, 6 e 11)
+- **Alimenta:** ADR-022 (compromissos 7 e 11); emenda ao ADR-003 e UDM (1, 3, 6 e 11)
 - **Histórico:** 01/12 criado a partir da resposta na #14 · 14/12 registrado; pergunta de volta feita · 22/12 princípios transformados em onze regras; #14 fechada; destino alterado; questão aberta #57
 - **Leitura:** Sofia respondeu à pergunta de 14/12 com "um exercício de transformar os princípios em regras" e encerrou a questão "por ora", com possíveis complementações. É proposta do Ponto-Focal; o comentário não diz que o Comitê Gestor aprovou esta redação. O que muda na arquitetura:
   - **Territórios e maretórios (1 a 3).** A interoperabilidade com a Plataforma de Territórios Tradicionais já está desenhada no C4, sem implementação. Maretório e protocolo biocultural não têm campo no modelo de dados.
@@ -372,18 +372,23 @@ onde o Relato nascer.
 
 ## 3. Plano mínimo de documentos, se e quando for executado
 
+> **Numeração (22/12/2026).** A ADR da identificação do detentor passa a ser a **ADR-022**. O número 018,
+> antes reservado a ela, foi usado em 27/10 pela [Custódia Local](architecture-decisions/ADR-018-custodia-local-e-envio.md).
+> Nos documentos de reunião e de análise até 03/10/2026, "ADR-018" quer dizer a do detentor. A ADR-019
+> (sagrado) mantém o número reservado.
+
 Registrado como proposta. **Nada disto foi feito.** Situação em 2026-10-03. A coluna *Bloqueado por* lista as Issues que travam a linha.
 
 | Documento | Conteúdo | Itens que consome | Pronto para escrever? | Bloqueado por |
 |---|---|---|---|---|
-| **ADR-018 — Identificação do detentor** | Grupo legal da Lei nº 13.123 e categoria por lista não exaustiva; coletivo obrigatório, hierarquia opcional, pertencimento N:N, autodenominação; campo de quem compartilhou; três formas de nomeação, uma por pessoa; nome real opcional na persistência | I-01, I-02, I-06, I-07, I-08, I-16 | **Sim** — todos confirmados até 29/09 | — (escolha da lista de povos indígenas na §4, só para a categoria) |
+| **ADR-022 — Identificação do detentor** | Grupo legal da Lei nº 13.123 e categoria por lista não exaustiva; coletivo obrigatório, hierarquia opcional, pertencimento N:N, autodenominação; campo de quem compartilhou; três formas de nomeação, uma por pessoa; nome real opcional na persistência | I-01, I-02, I-06, I-07, I-08, I-16 | **Sim** — todos confirmados até 29/09 | [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58) (lista de povos indígenas, só para a categoria) |
 | **ADR-019 — Sagrado como dimensão, não nível** | Existência publicável × conteúdo protegido; sagrado e secreto independentes (quatro células); default privado na dúvida; supressão retroativa e liberação a pedido; sigilo por campo | I-03, I-04, I-11 | **Não** — espera o vocabulário sagrado × sigilo e a decisão sobre I-04 | [#9](https://github.com/edalcin/Arquitetura-BioCultural/issues/9), [#10](https://github.com/edalcin/Arquitetura-BioCultural/issues/10) |
 | Emenda à **ADR-015** | K8.3 (supressão individual); Q1 do K1 (detentor coletivo); K3 (eixo entre coletivos); K7 (linha de Evidência sagrada, perfil por coletivo, incerteza declarada); K4 (princípio da etiqueta, não o conjunto) | I-05, I-06, I-11, I-12, I-13, I-17, I-18 | Em parte — I-05 espera interlocutor de fontes primárias | [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#24](https://github.com/edalcin/Arquitetura-BioCultural/issues/24), [#25](https://github.com/edalcin/Arquitetura-BioCultural/issues/25), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29), [#20](https://github.com/edalcin/Arquitetura-BioCultural/issues/20), [#21](https://github.com/edalcin/Arquitetura-BioCultural/issues/21), [#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27), [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) |
-| Emenda ao **`contrato-harvest.md`** | §3 `holderPeople` estruturado; §4.1 escala sem `sacred`; §5 namespace no `id`; §8 baixa das pendências ① e ② | I-02, I-03, I-07, I-12 | Depois da ADR-018 e da ADR-019 | [#20](https://github.com/edalcin/Arquitetura-BioCultural/issues/20), [#21](https://github.com/edalcin/Arquitetura-BioCultural/issues/21) (§5, rótulos) |
-| Emenda ao **ADR-003**, ao **UDM** e ao **`docs/tecnico/CONTEXT.md`** | Entidade `Coletivo`; `detentor` sem enum de tipo; três estados de ausência de campo; verbete **Comunidade Tradicional** com três grupos | I-06, I-07, I-08, I-16 | Depois da ADR-018 | — |
+| Emenda ao **`contrato-harvest.md`** | §3 `holderPeople` estruturado; §4.1 escala sem `sacred`; §5 namespace no `id`; §8 baixa das pendências ① e ② | I-02, I-03, I-07, I-12 | Depois da ADR-022 e da ADR-019 | [#20](https://github.com/edalcin/Arquitetura-BioCultural/issues/20), [#21](https://github.com/edalcin/Arquitetura-BioCultural/issues/21) (§5, rótulos) |
+| Emenda ao **ADR-003**, ao **UDM** e ao **`docs/tecnico/CONTEXT.md`** | Entidade `Coletivo`; `detentor` sem enum de tipo; três estados de ausência de campo; verbete **Comunidade Tradicional** com três grupos | I-06, I-07, I-08, I-16 | Depois da ADR-022 | [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58) |
 | Requisito, sem ADR | Relatórios de pendência por coletivo, com três entradas: sem decisão, embargado, incerto → `proximosPassos.md` do BioCultDB e do BioCultRelatos | I-09, I-17, I-18 | Sim | [#17](https://github.com/edalcin/Arquitetura-BioCultural/issues/17), [#28](https://github.com/edalcin/Arquitetura-BioCultural/issues/28) (quem recebe o relatório) |
 
-Ficam de fora do plano por não terem resposta: **I-14** ([#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)), **I-15** ([#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29)), **I-19** (espera o material de Nivaldo) e a parte de **I-17** entre
+Ficam de fora do plano por não terem resposta: **I-14** ([#18](https://github.com/edalcin/Arquitetura-BioCultural/issues/18)), **I-15** ([#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11), [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12), [#29](https://github.com/edalcin/Arquitetura-BioCultural/issues/29)), **I-19** ([#59](https://github.com/edalcin/Arquitetura-BioCultural/issues/59)) e a parte de **I-17** entre
 unidades ([#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [#27](https://github.com/edalcin/Arquitetura-BioCultural/issues/27)).
 
 ---
@@ -392,7 +397,7 @@ unidades ([#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [
 
 - **Número de segmentos do Decreto nº 8.750/2016.** O `docs/tecnico/CONTEXT.md` (verbete **Comunidade Tradicional**) e o UDM (§3, Fonte de Atribuição) dizem 29 categorias;
   Sofia disse 28 em 29/09. A diferença pode estar em contar ou não "povos indígenas" e "juventude".
-  Conferir no texto do decreto antes de escrever a ADR-018.
+  Conferir no texto do decreto antes de escrever a ADR-022.
 - **"Agricultor tradicional" × "agricultor familiar".** Sofia disse "agricultores familiares" em 29/09;
   a Lei nº 13.123/2015, art. 2º, usa *agricultor tradicional*. Conferir antes de citar.
 - **Lista de referência de povos indígenas.** A da FUNAI chegou em 04/10 ([#15](https://github.com/edalcin/Arquitetura-BioCultural/issues/15)):
@@ -400,7 +405,7 @@ unidades ([#16](https://github.com/edalcin/Arquitetura-BioCultural/issues/16), [
   Documentação nº 8, dez. 1998 ([PDF](../Governanca/referencias/BOLETIM_DO_MUSEU_DO_INDIO___DOCUMENTACAO___N.8.pdf)).
   São 2.732 **grafias**, com remissão à forma adotada, tiradas de 11 trabalhos: serve para reconhecer nomes variantes.
   Não é lista dos povos atuais, e o próprio texto se apresenta como proposta a ser discutida.
-  Confirmar com a gestão, ao escrever a ADR do detentor, se ela basta ou se a lista padrão é a do ISA ou a do IBGE (Censo 2022).
+  A escolha (FUNAI, ISA, IBGE ou combinação) é da governança da arquitetura: [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58).
 - **`community: null`.** O `planoPropostaGovernanca.md` (Etapa 3, item §5.1 Titularidade) prescreve `community: null` + rótulo de
   atribuição incompleta para CTA de origem não identificável. É exatamente o **nulo silencioso** que o
   UDM §5 e o `contrato-harvest.md` §3 (parágrafo final, "Campo ausente e campo retido são coisas diferentes") proíbem, e contraria a redação afirmativa exigida por

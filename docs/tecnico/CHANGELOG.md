@@ -11,6 +11,21 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.0.
 
 ---
 
+## [4.4.1] - 2026-12-22
+
+**Domesticação e manejo, lista de povos indígenas e numeração das ADRs.** Prompts P-0044 a P-0047.
+
+### Adicionado
+
+- I-19 atualizado com a posição da gestão; segue aberto. O resumo da reunião de 26/10/2026 (Carolina Levis, Nivaldo Peroni e Eduardo Dalcin) está em revisão pelos participantes e só entra depois de aprovado.
+- *Issues* [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58) (lista de referência de povos indígenas) e [#59](https://github.com/edalcin/Arquitetura-BioCultural/issues/59) (evidências de manejo e domesticação).
+
+### Corrigido
+
+- Número repetido: a ADR da identificação do detentor, ainda não escrita, passa de 018 a **022**. A ADR-018 continua sendo a Custódia Local, já publicada e citada em outros repositórios. Documentos datados não mudam; a nota está em `impactos-na-arquitetura.md` §3.
+
+---
+
 ## [4.4.0] - 2026-12-22
 
 **Compromissos de adesão à federação.** Respostas dadas nas *Issues* #13, #14 e #15 levadas aos documentos. Prompts P-0042 e P-0043.

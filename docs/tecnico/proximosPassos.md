@@ -60,7 +60,10 @@ Custódia Local e Envio ao pluriverso, parada após a pesquisa — retomar pelo 
   [#11](https://github.com/edalcin/Arquitetura-BioCultural/issues/11); informe [#12](https://github.com/edalcin/Arquitetura-BioCultural/issues/12). Já respondidas entre reuniões: #13, #14 e #15 (vão para "Decisões entre reuniões" do resumo).
 - **Espera resposta de Sofia, fora da milestone:** [#57](https://github.com/edalcin/Arquitetura-BioCultural/issues/57), consentimento para incluir informação
   de artigo já publicado (compromisso 6). Uma das opções muda o BioCultDB.
-- **Domesticação e manejo (I-19):** pedir a Nivaldo acesso ao repositório dele, ainda privado, ou registrar o que a reunião concluiu.
+- **Também fora da milestone:** [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58), lista de referência de povos indígenas; [#59](https://github.com/edalcin/Arquitetura-BioCultural/issues/59), evidências de
+  manejo e domesticação (I-19), assunto para amadurecer, sem mudança no BioCultDB até lá.
+- **Resumo da reunião de 26/10 (domesticação e manejo):** espera a revisão e a aprovação de Nivaldo
+  Peroni e Carolina Levis, por e-mail. Só depois entra no repositório, no I-19 e na #59.
 - **Depois:** o primeiro ciclo completo no formato novo — resumo, revisão de Sofia, Revisão das
   Issues (aplicação), impactos, episódio em `docs/Pesquisa/IA/uso-de-ia.md`.
 - **Depois de duas reuniões no formato novo:** comparar as medidas de M-10
@@ -72,12 +75,12 @@ Custódia Local e Envio ao pluriverso, parada após a pesquisa — retomar pelo 
 
 Fonte: [`impactos-na-arquitetura.md`](impactos-na-arquitetura.md) §3 (plano mínimo de documentos).
 
-1. **Escrever a ADR-018 — identificação do detentor.** Pronta: consome I-01, I-02, I-06, I-07,
+1. **Escrever a ADR-022 — identificação do detentor.** Pronta: consome I-01, I-02, I-06, I-07,
    I-08 e I-16, todos confirmados. Antes, fechar as verificações do §4 do documento de impactos
    (número de segmentos do Decreto nº 8.750/2016; "agricultor tradicional"; lista de povos
-   indígenas: a da FUNAI chegou, mas é de 1998 e reúne grafias; confirmar se basta).
+   indígenas: a escolha é a [#58](https://github.com/edalcin/Arquitetura-BioCultural/issues/58), e não impede a escrita).
    Destrava a Q3 da ADR-015, a pendência ① (§2) e a H-Q2 da ADR-016.
-2. **Depois da ADR-018:** emendas ao ADR-003, ao UDM e ao `CONTEXT.md` (entidade Coletivo,
+2. **Depois da ADR-022:** emendas ao ADR-003, ao UDM e ao `CONTEXT.md` (entidade Coletivo,
    detentor sem enum de tipo, três estados de ausência de campo, verbete Comunidade Tradicional com
    três grupos) e ao `contrato-harvest.md` (§3 `holderPeople` estruturado).
 3. **Requisito sem ADR:** relatórios de pendência por coletivo, com três entradas (sem decisão,
@@ -142,7 +145,7 @@ fecha sai desta tabela.
 
 | # | Pendência | O que falta | Trava |
 |---|---|---|---|
-| ① | Formato do detentor individual | Decidido nas reuniões (I-01, I-02); falta aplicar na ADR-018 (§1.3) | Esquema do Relato (Passo 4) |
+| ① | Formato do detentor individual | Decidido nas reuniões (I-01, I-02); falta aplicar na ADR-022 (§1.3) | Esquema do Relato (Passo 4) |
 | ② | Rótulos culturais: API do Local Contexts Hub ou cópia local | Decisão técnica (§1.4). Quem pode aplicar rótulo em nome de todos é questão das comunidades (Pauta 2; [#20](https://github.com/edalcin/Arquitetura-BioCultural/issues/20), [#21](https://github.com/edalcin/Arquitetura-BioCultural/issues/21)) | Interface dos rótulos |
 | ④ | `sacred` equivale a `private`? (H-Q1 da ADR-016) | [#10](https://github.com/edalcin/Arquitetura-BioCultural/issues/10). Regra interina: equivale a `private` | ADR-016 → *Aceito* |
 | ⑥ | Vocabulário controlado de `assertionType` (Q5 da ADR-015) | Matéria do BioCultTermos e do Comitê | Esquema do Relato |
@@ -157,7 +160,7 @@ fecha sai desta tabela.
 | ⑯ | Sincronização assíncrona para baixa conectividade | Respondida pela visão Custódia Local e Envio (§1.5): sai daqui quando a ADR central for escrita | Uso em campo |
 | ⑰ | Auditoria dos prompts do BioCultDB contra envio de dado sensível a provedor externo de IA | Política escrita (`propostaGovernanca.md` §5.12, item 9); auditoria pendente no BioCultDB | Conformidade da extração por IA |
 | ⑱ | Capacitação das comunidades para operar a própria instância | C.A.R.E. R2; repartição não monetária (Lei 13.123/2015, art. 19) | Adoção pelas comunidades |
-| Passo 4 | Esquema do Relato como tabela | ADR-018 (①) | BioCultRelatos |
+| Passo 4 | Esquema do Relato como tabela | ADR-022 (①) | BioCultRelatos |
 | Passo 5 | Piloto ponta a ponta no estudo de caso | Esquema do Relato e agenda do estudo de caso do BioCultRelatos | ADR-015 → *Aceito* |
 
 ---
@@ -171,9 +174,9 @@ flowchart TD
     I10["#10 sagrado e sigilo"] --> A19
     I10 --> A16["ADR-016 → Aceito"]
     COM["Comitê Federado"] --> A16
-    V["Verificações<br/>impactos §4"] --> A18["ADR-018"]
-    A18 --> EM["Emendas ADR-003 · UDM ·<br/>CONTEXT · contrato"]
-    A18 --> P4["Passo 4<br/>esquema do Relato"]
+    V["Verificações<br/>impactos §4"] --> A22["ADR-022"]
+    A22 --> EM["Emendas ADR-003 · UDM ·<br/>CONTEXT · contrato"]
+    A22 --> P4["Passo 4<br/>esquema do Relato"]
     AQ["AcquisitionService<br/>generalizado"] --> U["Relatos · Acervos ·<br/>Naturalistas"]
     P4 --> P5["Passo 5<br/>piloto ponta a ponta"]
     U --> P5
@@ -202,7 +205,7 @@ Só o BioCultDB (com o BioCultTermos) está implementado. Das demais ferramentas
 
 ## 5. Verificações e consistência a fazer
 
-- **Verificações do documento de impactos** — [`impactos-na-arquitetura.md`](impactos-na-arquitetura.md) §4 (antes da ADR-018).
+- **Verificações do documento de impactos** — [`impactos-na-arquitetura.md`](impactos-na-arquitetura.md) §4 (antes da ADR-022).
 - **Diagramas C4** (`docs/tecnico/c4-model/`) — falam em coleta de registros `visibility: public`; desatualizados na letra desde a ADR-016.
 - **`propostaGovernanca.md` §5.5** — descreve Label/Notice sem citar o regime enunciativo, que decide qual dos dois se aplica.
 - **Descrição técnica** (`docs/tecnico/README.md`, "Quatro Fontes") — ainda usa "evidências" como termo guarda-chuva em vários pontos.

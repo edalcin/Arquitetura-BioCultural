@@ -212,4 +212,5 @@ dúvida sobre um documento usa o modelo "Dúvida". Guia para quem participa:
 | 2026-09-18 | Sofia Zank | anotações de Sofia | [resumo](Reunioes/2026-09-18-reuniao-sofia.md) | [impactos](Reunioes/2026-09-18-impactos-reuniao-sofia.md) |
 | 2026-09-29 | Sofia Zank | [pauta](Reunioes/2026-09-29-pauta-reuniao-sofia.md) | [resumo](Reunioes/2026-09-29-reuniao-sofia.md) | [impactos](Reunioes/2026-09-29-impactos-reuniao-sofia.md) |
 | — | — | [retrato da última pauta no formato antigo](Reunioes/2026-10-03-retrato-pauta-formato-antigo.md) (03/10, não usada) | — | — |
+| 2026-10-26 | Carolina Levis e Nivaldo Peroni (domesticação e manejo) | — | em revisão pelos participantes | — (articulação) |
 | a definir | Sofia Zank; Viviane Kruel, se aceitar | [próxima pauta](Reunioes/proxima-pauta-reuniao-sofia.md) · [milestone](https://github.com/edalcin/Arquitetura-BioCultural/milestone/1) | — | — |
